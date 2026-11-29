@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261128001",
-            "title": "Will the Labour Party today officially call for an emergency debate in Parliament next week regarding the Online Safety Bill?",
-            "payout": 1.46,
-            "desc": "Following yesterday's contentious vote and internal government strife over the Online Safety Bill, the opposition Labour Party is under pressure to capitalize. An announcement demanding an emergency debate could be made today to maintain political pressure over the weekend."
+            "id": "20261129001",
+            "title": "Will a prominent political pundit on a major UK Sunday news programme today suggest the Prime Minister's leadership is 'untenable' in the wake of the Online Safety Bill vote?",
+            "payout": 1.9,
+            "desc": "Following yesterday's contentious vote and internal government strife over the Online Safety Bill, Sunday political talk shows are expected to feature strong opinions. A leading pundit may use the opportunity to deliver a particularly scathing assessment of the Prime Minister's position."
         },
         {
-            "id": "20261128002",
-            "title": "Will the First Minister of Scotland today release a public statement criticizing the UK Government's handling of yesterday's Online Safety Bill vote?",
-            "payout": 1.27,
-            "desc": "With the UK Online Safety Bill having faced significant controversy, the Scottish Government, often keen to highlight divergence from Westminster, may issue a statement today, a Saturday, to assert its position and appeal to its base."
-        },
-        {
-            "id": "20261128003",
-            "title": "Will a major UK newspaper today publish an exclusive leak detailing the new revised timeline for HS2 Phase 2b following yesterday's internal briefing?",
+            "id": "20261129002",
+            "title": "Will the Scottish Government today issue a formal statement condemning the UK Government's Online Safety Bill as an 'overreach' of Westminster powers?",
             "payout": 1.36,
-            "desc": "After yesterday's anticipated internal update to MPs on HS2 Phase 2b delays, it's highly plausible that details, including a new timeline, could be leaked to a prominent newspaper over the weekend, aiming to be published in tomorrow's Sunday editions or as a breaking online story today."
+            "desc": "With the UK Online Safety Bill having faced significant controversy, the Scottish Government, often keen to highlight divergence from Westminster, may issue a statement today, a Sunday, to assert its position regarding devolved powers and criticize the bill's implications for Scotland."
         },
         {
-            "id": "20261128004",
-            "title": "Will the US State Department today issue a formal condemnation of the UN Security Council's failure to vote on its South China Sea resolution?",
-            "payout": 1.19,
-            "desc": "Following the UN Security Council's failure to vote on the US-proposed resolution yesterday, Washington will be keen to project strength and dissatisfaction. A formal condemnation or a statement expressing regret and vowing continued action is highly likely to be issued today."
+            "id": "20261129003",
+            "title": "Will a spokesperson for HS2 Ltd today confirm that the company is reviewing options for 'value engineering' on Phase 2b following recent internal briefings?",
+            "payout": 2.38,
+            "desc": "After yesterday's anticipated internal update to MPs on HS2 Phase 2b delays and potential leaks, HS2 Ltd may issue a statement today, a Sunday, to manage the narrative, potentially confirming that cost-saving measures, often termed 'value engineering', are being actively considered."
         },
         {
-            "id": "20261128005",
-            "title": "Will the UN Office for the Coordination of Humanitarian Affairs (OCHA) today release an updated humanitarian appeal for [Fictional Conflict Zone II]?",
+            "id": "20261129004",
+            "title": "Will a spokesperson for the European Union today explicitly call for de-escalation from all parties in the South China Sea following yesterday's UN Security Council deadlock?",
             "payout": 1.58,
-            "desc": "Given the ongoing conflict and yesterday's reported failure of an evacuation effort, international bodies like OCHA are often quick to highlight escalating needs. An updated humanitarian appeal, possibly increasing funding targets or detailing new challenges, could be issued today to draw urgent attention to the crisis."
+            "desc": "Following the UN Security Council's failure to vote on the US-proposed resolution yesterday, the European Union, a strong advocate for international law and stability, may issue a statement today to urge all parties in the South China Sea to reduce tensions and pursue peaceful dialogue."
+        },
+        {
+            "id": "20261129005",
+            "title": "Will a major international news agency today report that new displacement figures for [Fictional Conflict Zone II] have exceeded 500,000 in the past week?",
+            "payout": 1.73,
+            "desc": "Given the ongoing conflict and yesterday's reported failure of an evacuation effort, humanitarian organizations or local sources might release updated, stark figures to journalists over the weekend to amplify the crisis, leading to a major news agency publishing these new, significantly increased displacement numbers today."
         }
     ],
     "history": [
@@ -8281,7 +8281,47 @@
             "desc": "Despite the failure of a broader ceasefire, negotiations for localized humanitarian corridors have continued. Aid agencies, including the IRC, have been making preparations for a limited window today to move civilians out of [Fictional City Name], with a confirmation expected if the operation proceeds as planned.",
             "result": "LOST",
             "settled_at": "2026-11-28"
+        },
+        {
+            "id": "20261128001",
+            "title": "Will the Labour Party today officially call for an emergency debate in Parliament next week regarding the Online Safety Bill?",
+            "payout": 1.46,
+            "desc": "Following yesterday's contentious vote and internal government strife over the Online Safety Bill, the opposition Labour Party is under pressure to capitalize. An announcement demanding an emergency debate could be made today to maintain political pressure over the weekend.",
+            "result": "LOST",
+            "settled_at": "2026-11-29"
+        },
+        {
+            "id": "20261128002",
+            "title": "Will the First Minister of Scotland today release a public statement criticizing the UK Government's handling of yesterday's Online Safety Bill vote?",
+            "payout": 1.27,
+            "desc": "With the UK Online Safety Bill having faced significant controversy, the Scottish Government, often keen to highlight divergence from Westminster, may issue a statement today, a Saturday, to assert its position and appeal to its base.",
+            "result": "WON",
+            "settled_at": "2026-11-29"
+        },
+        {
+            "id": "20261128003",
+            "title": "Will a major UK newspaper today publish an exclusive leak detailing the new revised timeline for HS2 Phase 2b following yesterday's internal briefing?",
+            "payout": 1.36,
+            "desc": "After yesterday's anticipated internal update to MPs on HS2 Phase 2b delays, it's highly plausible that details, including a new timeline, could be leaked to a prominent newspaper over the weekend, aiming to be published in tomorrow's Sunday editions or as a breaking online story today.",
+            "result": "LOST",
+            "settled_at": "2026-11-29"
+        },
+        {
+            "id": "20261128004",
+            "title": "Will the US State Department today issue a formal condemnation of the UN Security Council's failure to vote on its South China Sea resolution?",
+            "payout": 1.19,
+            "desc": "Following the UN Security Council's failure to vote on the US-proposed resolution yesterday, Washington will be keen to project strength and dissatisfaction. A formal condemnation or a statement expressing regret and vowing continued action is highly likely to be issued today.",
+            "result": "WON",
+            "settled_at": "2026-11-29"
+        },
+        {
+            "id": "20261128005",
+            "title": "Will the UN Office for the Coordination of Humanitarian Affairs (OCHA) today release an updated humanitarian appeal for [Fictional Conflict Zone II]?",
+            "payout": 1.58,
+            "desc": "Given the ongoing conflict and yesterday's reported failure of an evacuation effort, international bodies like OCHA are often quick to highlight escalating needs. An updated humanitarian appeal, possibly increasing funding targets or detailing new challenges, could be issued today to draw urgent attention to the crisis.",
+            "result": "WON",
+            "settled_at": "2026-11-29"
         }
     ],
-    "last_update": "2026-11-28 05:40"
+    "last_update": "2026-11-29 04:48"
 }
