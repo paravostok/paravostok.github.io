@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261129001",
-            "title": "Will a prominent political pundit on a major UK Sunday news programme today suggest the Prime Minister's leadership is 'untenable' in the wake of the Online Safety Bill vote?",
-            "payout": 1.9,
-            "desc": "Following yesterday's contentious vote and internal government strife over the Online Safety Bill, Sunday political talk shows are expected to feature strong opinions. A leading pundit may use the opportunity to deliver a particularly scathing assessment of the Prime Minister's position."
-        },
-        {
-            "id": "20261129002",
-            "title": "Will the Scottish Government today issue a formal statement condemning the UK Government's Online Safety Bill as an 'overreach' of Westminster powers?",
-            "payout": 1.36,
-            "desc": "With the UK Online Safety Bill having faced significant controversy, the Scottish Government, often keen to highlight divergence from Westminster, may issue a statement today, a Sunday, to assert its position regarding devolved powers and criticize the bill's implications for Scotland."
-        },
-        {
-            "id": "20261129003",
-            "title": "Will a spokesperson for HS2 Ltd today confirm that the company is reviewing options for 'value engineering' on Phase 2b following recent internal briefings?",
+            "id": "20261130001",
+            "title": "Will the Prime Minister's official spokesperson today confirm that a mini-reshuffle is being considered in the wake of the Online Safety Bill vote?",
             "payout": 2.38,
-            "desc": "After yesterday's anticipated internal update to MPs on HS2 Phase 2b delays and potential leaks, HS2 Ltd may issue a statement today, a Sunday, to manage the narrative, potentially confirming that cost-saving measures, often termed 'value engineering', are being actively considered."
+            "desc": "Following widespread reports of discontent and potential ministerial dissent after yesterday's contentious Online Safety Bill vote, Downing Street may be pressed on the stability of the government, leading to a nuanced confirmation of ongoing internal discussions or considerations of personnel changes."
         },
         {
-            "id": "20261129004",
-            "title": "Will a spokesperson for the European Union today explicitly call for de-escalation from all parties in the South China Sea following yesterday's UN Security Council deadlock?",
+            "id": "20261130002",
+            "title": "Will the Scottish National Party (SNP) today formally announce a new timetable for a second independence referendum bill to be introduced to Holyrood?",
+            "payout": 2.71,
+            "desc": "With heightened tensions between Holyrood and Westminster over recent legislation, the SNP may choose today, a Monday, to re-emphasize their independence agenda and assert their mandate, potentially by setting a new, concrete timeline for the introduction of a referendum bill to the Scottish Parliament."
+        },
+        {
+            "id": "20261130003",
+            "title": "Will the Department for Transport today issue a statement acknowledging 'significant challenges' in the delivery of HS2 Phase 2b?",
             "payout": 1.58,
-            "desc": "Following the UN Security Council's failure to vote on the US-proposed resolution yesterday, the European Union, a strong advocate for international law and stability, may issue a statement today to urge all parties in the South China Sea to reduce tensions and pursue peaceful dialogue."
+            "desc": "Following yesterday's reports of HS2 Ltd's 'value engineering' review for Phase 2b and ongoing concerns about project costs and timelines, the Department for Transport may feel compelled to address the growing speculation today, potentially with a statement indicating significant difficulties or obstacles."
         },
         {
-            "id": "20261129005",
-            "title": "Will a major international news agency today report that new displacement figures for [Fictional Conflict Zone II] have exceeded 500,000 in the past week?",
-            "payout": 1.73,
-            "desc": "Given the ongoing conflict and yesterday's reported failure of an evacuation effort, humanitarian organizations or local sources might release updated, stark figures to journalists over the weekend to amplify the crisis, leading to a major news agency publishing these new, significantly increased displacement numbers today."
+            "id": "20261130004",
+            "title": "Will a spokesperson for the US State Department today explicitly welcome the EU's call for de-escalation in the South China Sea?",
+            "payout": 1.36,
+            "desc": "Following the European Union's statement yesterday urging de-escalation in the South China Sea after the UN Security Council deadlock, the United States, a key ally and proponent of stability in the region, is highly likely to issue a supportive statement today to reinforce diplomatic efforts and a common stance."
+        },
+        {
+            "id": "20261130005",
+            "title": "Will the UN Secretary-General's spokesperson today confirm that emergency aid convoys are being prepared for immediate deployment to [Fictional Conflict Zone II]?",
+            "payout": 1.46,
+            "desc": "In light of alarming new displacement figures reported yesterday from [Fictional Conflict Zone II] exceeding 500,000, the United Nations is expected to prioritize a robust humanitarian response. A spokesperson may confirm preparatory actions for urgent aid delivery today to address the escalating crisis."
         }
     ],
     "history": [
@@ -8321,7 +8321,47 @@
             "desc": "Given the ongoing conflict and yesterday's reported failure of an evacuation effort, international bodies like OCHA are often quick to highlight escalating needs. An updated humanitarian appeal, possibly increasing funding targets or detailing new challenges, could be issued today to draw urgent attention to the crisis.",
             "result": "WON",
             "settled_at": "2026-11-29"
+        },
+        {
+            "id": "20261129001",
+            "title": "Will a prominent political pundit on a major UK Sunday news programme today suggest the Prime Minister's leadership is 'untenable' in the wake of the Online Safety Bill vote?",
+            "payout": 1.9,
+            "desc": "Following yesterday's contentious vote and internal government strife over the Online Safety Bill, Sunday political talk shows are expected to feature strong opinions. A leading pundit may use the opportunity to deliver a particularly scathing assessment of the Prime Minister's position.",
+            "result": "WON",
+            "settled_at": "2026-11-30"
+        },
+        {
+            "id": "20261129002",
+            "title": "Will the Scottish Government today issue a formal statement condemning the UK Government's Online Safety Bill as an 'overreach' of Westminster powers?",
+            "payout": 1.36,
+            "desc": "With the UK Online Safety Bill having faced significant controversy, the Scottish Government, often keen to highlight divergence from Westminster, may issue a statement today, a Sunday, to assert its position regarding devolved powers and criticize the bill's implications for Scotland.",
+            "result": "WON",
+            "settled_at": "2026-11-30"
+        },
+        {
+            "id": "20261129003",
+            "title": "Will a spokesperson for HS2 Ltd today confirm that the company is reviewing options for 'value engineering' on Phase 2b following recent internal briefings?",
+            "payout": 2.38,
+            "desc": "After yesterday's anticipated internal update to MPs on HS2 Phase 2b delays and potential leaks, HS2 Ltd may issue a statement today, a Sunday, to manage the narrative, potentially confirming that cost-saving measures, often termed 'value engineering', are being actively considered.",
+            "result": "WON",
+            "settled_at": "2026-11-30"
+        },
+        {
+            "id": "20261129004",
+            "title": "Will a spokesperson for the European Union today explicitly call for de-escalation from all parties in the South China Sea following yesterday's UN Security Council deadlock?",
+            "payout": 1.58,
+            "desc": "Following the UN Security Council's failure to vote on the US-proposed resolution yesterday, the European Union, a strong advocate for international law and stability, may issue a statement today to urge all parties in the South China Sea to reduce tensions and pursue peaceful dialogue.",
+            "result": "WON",
+            "settled_at": "2026-11-30"
+        },
+        {
+            "id": "20261129005",
+            "title": "Will a major international news agency today report that new displacement figures for [Fictional Conflict Zone II] have exceeded 500,000 in the past week?",
+            "payout": 1.73,
+            "desc": "Given the ongoing conflict and yesterday's reported failure of an evacuation effort, humanitarian organizations or local sources might release updated, stark figures to journalists over the weekend to amplify the crisis, leading to a major news agency publishing these new, significantly increased displacement numbers today.",
+            "result": "WON",
+            "settled_at": "2026-11-30"
         }
     ],
-    "last_update": "2026-11-29 04:48"
+    "last_update": "2026-11-30 05:23"
 }
