@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261201100001",
-            "title": "Will a Conservative MP today publicly call for a vote of no confidence in the Prime Minister?",
-            "payout": 2.71,
-            "desc": "Following yesterday's reports of discontent after the Online Safety Bill vote and ongoing speculation regarding the Prime Minister's authority, a backbench Conservative MP, feeling the pressure, may today choose to publicly state their intention to submit a letter of no confidence, or outright demand a leadership contest."
+            "id": "20261202100001",
+            "title": "Will the Chancellor of the Exchequer announce an emergency review of public sector capital spending in today's Treasury questions?",
+            "payout": 2.47,
+            "desc": "Following leaked memos over the weekend suggesting fiscal headroom is tighter than previously projected, speculation is mounting that the Chancellor may face direct questioning in the House of Commons today regarding potential slowdowns or prioritization shifts in major infrastructure budgets."
         },
         {
-            "id": "20261201100002",
-            "title": "Will the Scottish Government today announce a formal public consultation on proposals to decentralize further powers to local authorities?",
-            "payout": 1.73,
-            "desc": "Following recent calls from opposition parties and local government associations for greater autonomy, and amidst ongoing debates about the structure of devolved power, the Scottish Government might choose today to launch a formal public consultation on specific proposals to transfer more decision-making and funding responsibilities to councils, signaling a new direction in local governance strategy."
+            "id": "20261202100002",
+            "title": "Will the First Minister of Scotland today face a motion of no confidence tabled by the Scottish Conservatives over NHS waiting time targets?",
+            "payout": 3.16,
+            "desc": "With the latest quarterly health statistics published this morning revealing a further increase in waiting list backlogs, the Scottish Conservative leader has signaled that decisive parliamentary action could be taken before the end of the trading day to hold the government to account."
         },
         {
-            "id": "20261201100003",
-            "title": "Will Transport for London (TfL) today confirm a new deadline for the opening of the Crossrail 2 project's initial phase?",
+            "id": "20261202100003",
+            "title": "Will Network Rail and the RMT union announce a breakthrough agreement today to avert upcoming Christmas rail strikes?",
+            "payout": 1.9,
+            "desc": "With intensive behind-the-scenes talks reportedly underway at Acas following last week's ballot announcements, insiders suggest that both parties are under immense pressure to deliver a concrete resolution or revised pay offer before the close of business today."
+        },
+        {
+            "id": "20261202100004",
+            "title": "Will the UN Secretary-General call an emergency press conference today regarding the stalled humanitarian corridor negotiations in Eastern Europe?",
             "payout": 2.11,
-            "desc": "With increasing public pressure for progress on the long-delayed Crossrail 2 and following recent vague statements about 'ongoing reviews', TfL may be compelled today to issue a more concrete update, potentially confirming a revised completion date for the first operational section to appease stakeholders and commuters."
+            "desc": "Amidst rapidly deteriorating conditions on the ground and reports of stalled diplomatic channels, diplomatic sources indicate the UN leadership may step forward today to brief the international press on a final framework proposal aimed at restarting negotiations."
         },
         {
-            "id": "20261201100004",
-            "title": "Will the President of the European Commission today publicly endorse the upcoming G7 summit's focus on global climate finance mechanisms?",
-            "payout": 1.36,
-            "desc": "Ahead of the anticipated G7 leaders' summit later this month, and with growing international focus on climate change funding post-COP, the EC President may use a scheduled press conference or official statement today to explicitly back the G7's stated agenda to build momentum and demonstrate EU leadership in environmental diplomacy."
-        },
-        {
-            "id": "20261201100005",
-            "title": "Will the UN Security Council today formally adopt a resolution calling for an immediate and unconditional ceasefire in [Fictional Conflict Zone II]?",
-            "payout": 3.8,
-            "desc": "Following yesterday's reports of escalating humanitarian crisis and new displacement figures, and with UN aid convoys now being prepared, pressure may have mounted sufficiently for the Security Council to move beyond previous stalemates and pass a legally binding resolution demanding a complete halt to hostilities, potentially during a scheduled emergency session."
+            "id": "20261202100005",
+            "title": "Will the US State Department today issue a formal travel advisory upgrade for parts of the Middle East following overnight security incidents?",
+            "payout": 1.58,
+            "desc": "Following a series of reported security escalations overnight and emergency briefings held by intelligence officials early this morning, the State Department is widely expected by diplomatic correspondents to update its travel warnings before the end of the day."
         }
     ],
     "history": [
@@ -8401,7 +8401,47 @@
             "desc": "In light of alarming new displacement figures reported yesterday from [Fictional Conflict Zone II] exceeding 500,000, the United Nations is expected to prioritize a robust humanitarian response. A spokesperson may confirm preparatory actions for urgent aid delivery today to address the escalating crisis.",
             "result": "WON",
             "settled_at": "2026-12-01"
+        },
+        {
+            "id": "20261201100001",
+            "title": "Will a Conservative MP today publicly call for a vote of no confidence in the Prime Minister?",
+            "payout": 2.71,
+            "desc": "Following yesterday's reports of discontent after the Online Safety Bill vote and ongoing speculation regarding the Prime Minister's authority, a backbench Conservative MP, feeling the pressure, may today choose to publicly state their intention to submit a letter of no confidence, or outright demand a leadership contest.",
+            "result": "LOST",
+            "settled_at": "2026-12-02"
+        },
+        {
+            "id": "20261201100002",
+            "title": "Will the Scottish Government today announce a formal public consultation on proposals to decentralize further powers to local authorities?",
+            "payout": 1.73,
+            "desc": "Following recent calls from opposition parties and local government associations for greater autonomy, and amidst ongoing debates about the structure of devolved power, the Scottish Government might choose today to launch a formal public consultation on specific proposals to transfer more decision-making and funding responsibilities to councils, signaling a new direction in local governance strategy.",
+            "result": "LOST",
+            "settled_at": "2026-12-02"
+        },
+        {
+            "id": "20261201100003",
+            "title": "Will Transport for London (TfL) today confirm a new deadline for the opening of the Crossrail 2 project's initial phase?",
+            "payout": 2.11,
+            "desc": "With increasing public pressure for progress on the long-delayed Crossrail 2 and following recent vague statements about 'ongoing reviews', TfL may be compelled today to issue a more concrete update, potentially confirming a revised completion date for the first operational section to appease stakeholders and commuters.",
+            "result": "LOST",
+            "settled_at": "2026-12-02"
+        },
+        {
+            "id": "20261201100004",
+            "title": "Will the President of the European Commission today publicly endorse the upcoming G7 summit's focus on global climate finance mechanisms?",
+            "payout": 1.36,
+            "desc": "Ahead of the anticipated G7 leaders' summit later this month, and with growing international focus on climate change funding post-COP, the EC President may use a scheduled press conference or official statement today to explicitly back the G7's stated agenda to build momentum and demonstrate EU leadership in environmental diplomacy.",
+            "result": "LOST",
+            "settled_at": "2026-12-02"
+        },
+        {
+            "id": "20261201100005",
+            "title": "Will the UN Security Council today formally adopt a resolution calling for an immediate and unconditional ceasefire in [Fictional Conflict Zone II]?",
+            "payout": 3.8,
+            "desc": "Following yesterday's reports of escalating humanitarian crisis and new displacement figures, and with UN aid convoys now being prepared, pressure may have mounted sufficiently for the Security Council to move beyond previous stalemates and pass a legally binding resolution demanding a complete halt to hostilities, potentially during a scheduled emergency session.",
+            "result": "LOST",
+            "settled_at": "2026-12-02"
         }
     ],
-    "last_update": "2026-12-01 13:18"
+    "last_update": "2026-12-02 19:24"
 }
