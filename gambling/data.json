@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261203100001",
-            "title": "Will the UK Chancellor face an urgent question in the House of Commons today regarding public sector pay settlement figures?",
+            "id": "20261204100001",
+            "title": "Will the UK Chancellor face an urgent question in the House of Commons today regarding NHS winter funding allocations?",
             "payout": 2.11,
-            "desc": "Following leaked Treasury projections indicating tighter fiscal constraints for the upcoming quarter, opposition whips are reportedly preparing an urgent question to pressure the Chancellor on whether planned public sector pay settlements will be revised before the winter recess."
+            "desc": "Following mounting pressure from health sector unions and leaked NHS trust correspondence highlighting anticipated winter pressures, opposition MPs are reportedly lining up an urgent question in Parliament today."
         },
         {
-            "id": "20261203100002",
-            "title": "Will the Scottish First Minister today announce a fresh consultation on proposed retail business rate reliefs during First Minister's Questions?",
-            "payout": 2.53,
-            "desc": "With high street retail bodies stepping up lobbying efforts over escalating operating costs, rumors are circulating in Holyrood lobbies that the First Minister may use today's parliamentary session to signal a potential package of targeted business rate supports."
-        },
-        {
-            "id": "20261203100003",
-            "title": "Will Network Rail and major rolling stock operators confirm a revised emergency timetable for the upcoming weekend due to adverse weather warnings?",
-            "payout": 1.78,
-            "desc": "With the Met Office issuing severe weather alerts across northern regions, rail operators are currently holding crisis meetings to decide whether pre-emptive speed restrictions and service curtailments will be officially implemented before the end of the working day."
-        },
-        {
-            "id": "20261203100004",
-            "title": "Will the UN Security Council schedule an emergency closed-door session today following fresh diplomatic fallout in Eastern Europe?",
-            "payout": 1.9,
-            "desc": "Following a sudden breakdown in recent back-channel diplomatic exchanges and heightened rhetorical escalations overnight, permanent mission insiders suggest an emergency consultation could be called before the close of business."
-        },
-        {
-            "id": "20261203100005",
-            "title": "Will the US Department of Defense announce a new package of international defense-industrial cooperation agreements before the close of trading today?",
+            "id": "20261204100002",
+            "title": "Will the Scottish First Minister today confirm a new funding package for green energy infrastructure during First Minister's Questions?",
             "payout": 2.37,
-            "desc": "Amid ongoing strategic alignment talks with transatlantic allies and scheduled briefings at the Pentagon, defense correspondents anticipate a formal announcement regarding joint technological procurement frameworks today."
+            "desc": "With renewable energy developers lobbying Holyrood for clearer fiscal incentives ahead of the winter budget cycle, rumors are circulating that the First Minister will preview a new green investment framework today."
+        },
+        {
+            "id": "20261204100003",
+            "title": "Will Network Rail announce speed restrictions or emergency service alterations today due to forecasted severe weather warnings?",
+            "payout": 1.78,
+            "desc": "With the Met Office issuing yellow and amber weather warnings for high winds across western coastal routes, rail operators are reviewing contingency plans and expected to issue safety updates before evening peak travel."
+        },
+        {
+            "id": "20261204100004",
+            "title": "Will the UN Security Council hold an emergency briefing today regarding escalating naval tensions in the South China Sea?",
+            "payout": 2.53,
+            "desc": "Following a reported maritime close-encounter incident overnight and subsequent diplomatic protests from regional actors, diplomatic sources indicate that an urgent closed-door security briefing could be called."
+        },
+        {
+            "id": "20261204100005",
+            "title": "Will the US State Department announce new diplomatic sanctions targeting international supply chain networks before the end of the trading day?",
+            "payout": 1.9,
+            "desc": "Amid ongoing inter-agency reviews regarding strategic trade compliance and allied security frameworks, Washington insiders anticipate a coordinated sanctions announcement later this afternoon."
         }
     ],
     "history": [
@@ -8481,7 +8481,47 @@
             "desc": "Following a series of reported security escalations overnight and emergency briefings held by intelligence officials early this morning, the State Department is widely expected by diplomatic correspondents to update its travel warnings before the end of the day.",
             "result": "LOST",
             "settled_at": "2026-12-03"
+        },
+        {
+            "id": "20261203100001",
+            "title": "Will the UK Chancellor face an urgent question in the House of Commons today regarding public sector pay settlement figures?",
+            "payout": 2.11,
+            "desc": "Following leaked Treasury projections indicating tighter fiscal constraints for the upcoming quarter, opposition whips are reportedly preparing an urgent question to pressure the Chancellor on whether planned public sector pay settlements will be revised before the winter recess.",
+            "result": "LOST",
+            "settled_at": "2026-12-04"
+        },
+        {
+            "id": "20261203100002",
+            "title": "Will the Scottish First Minister today announce a fresh consultation on proposed retail business rate reliefs during First Minister's Questions?",
+            "payout": 2.53,
+            "desc": "With high street retail bodies stepping up lobbying efforts over escalating operating costs, rumors are circulating in Holyrood lobbies that the First Minister may use today's parliamentary session to signal a potential package of targeted business rate supports.",
+            "result": "LOST",
+            "settled_at": "2026-12-04"
+        },
+        {
+            "id": "20261203100003",
+            "title": "Will Network Rail and major rolling stock operators confirm a revised emergency timetable for the upcoming weekend due to adverse weather warnings?",
+            "payout": 1.78,
+            "desc": "With the Met Office issuing severe weather alerts across northern regions, rail operators are currently holding crisis meetings to decide whether pre-emptive speed restrictions and service curtailments will be officially implemented before the end of the working day.",
+            "result": "LOST",
+            "settled_at": "2026-12-04"
+        },
+        {
+            "id": "20261203100004",
+            "title": "Will the UN Security Council schedule an emergency closed-door session today following fresh diplomatic fallout in Eastern Europe?",
+            "payout": 1.9,
+            "desc": "Following a sudden breakdown in recent back-channel diplomatic exchanges and heightened rhetorical escalations overnight, permanent mission insiders suggest an emergency consultation could be called before the close of business.",
+            "result": "LOST",
+            "settled_at": "2026-12-04"
+        },
+        {
+            "id": "20261203100005",
+            "title": "Will the US Department of Defense announce a new package of international defense-industrial cooperation agreements before the close of trading today?",
+            "payout": 2.37,
+            "desc": "Amid ongoing strategic alignment talks with transatlantic allies and scheduled briefings at the Pentagon, defense correspondents anticipate a formal announcement regarding joint technological procurement frameworks today.",
+            "result": "LOST",
+            "settled_at": "2026-12-04"
         }
     ],
-    "last_update": "2026-12-03 22:59"
+    "last_update": "2026-12-04 12:13"
 }
