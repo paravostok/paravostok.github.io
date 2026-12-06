@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261205090001",
-            "title": "Will the UK Chancellor face an urgent question in the House of Commons today regarding unexpected public borrowing figures?",
+            "id": "20261206090001",
+            "title": "Will the UK Chancellor make an unscheduled broadcast statement regarding public sector wage negotiations today?",
             "payout": 2.22,
-            "desc": "Following the release of preliminary fiscal data highlighting tighter revenue margins, opposition parties have indicated they are preparing an urgent question for the Treasury bench today."
+            "desc": "With union leaders threatening coordinated weekend strikes over revised pay offers, Treasury sources suggest a high-level intervention may be broadcast before the evening news."
         },
         {
-            "id": "20261205090002",
-            "title": "Will the Scottish First Minister today announce a revised timeline for the rollout of rural digital broadband connectivity?",
+            "id": "20261206090002",
+            "title": "Will the Scottish First Minister face a motion of no confidence from opposition parties by the end of the parliamentary day?",
             "payout": 2.45,
-            "desc": "Amid mounting pressure from rural MSPs and agricultural stakeholders over delayed rollout milestones, rumors suggest the Scottish Government will issue a revised delivery schedule today."
+            "desc": "Following explosive revelations regarding regional transport budget allocation, opposition leaders have been holding emergency morning talks to table an immediate vote."
         },
         {
-            "id": "20261205090003",
-            "title": "Will Network Rail implement emergency speed restrictions on key English Midlands routes today due to high wind warnings?",
+            "id": "20261206090003",
+            "title": "Will National Highways implement a nationwide speed limit reduction on smart motorways due to expected severe winter weather today?",
             "payout": 1.85,
-            "desc": "With the Met Office issuing localized weather alerts for high gusts across the Midlands, rail operators are reviewing contingency measures ahead of the afternoon commuter peak."
+            "desc": "As a rapidly forming cold front sweeps across the UK, meteorological agencies warn of sudden ice and high winds, prompting speculation of emergency gantry restrictions."
         },
         {
-            "id": "20261205090004",
-            "title": "Will the UN Security Council schedule an emergency consultative session today following a major diplomatic escalation in Eastern Europe?",
+            "id": "20261206090004",
+            "title": "Will the UN Security Council vote on a newly drafted humanitarian ceasefire resolution before midnight?",
             "payout": 2.11,
-            "desc": "Following intense overnight diplomatic exchanges and calls from several member states, diplomatic sources hint that an emergency consultation could be called before the close of business."
+            "desc": "Diplomatic envoys in New York have been locked in overnight closed-door negotiations on a revised text, with the presidency signaling a potential vote later today."
         },
         {
-            "id": "20261205090005",
-            "title": "Will the US State Department announce new targeted sanctions on international shipping entities before the end of the trading day?",
+            "id": "20261206090005",
+            "title": "Will the US State Department issue a formal travel advisory upgrade for Eastern European border regions today?",
             "payout": 1.98,
-            "desc": "Washington insiders report that ongoing inter-agency reviews regarding maritime compliance frameworks are nearing completion, with an announcement widely expected this afternoon."
+            "desc": "Intelligence updates regarding heightened tactical movements near critical border infrastructure have prompted senior officials to review regional safety posture ahead of a scheduled afternoon press briefing."
         }
     ],
     "history": [
@@ -8561,7 +8561,47 @@
             "desc": "Amid ongoing inter-agency reviews regarding strategic trade compliance and allied security frameworks, Washington insiders anticipate a coordinated sanctions announcement later this afternoon.",
             "result": "LOST",
             "settled_at": "2026-12-05"
+        },
+        {
+            "id": "20261205090001",
+            "title": "Will the UK Chancellor face an urgent question in the House of Commons today regarding unexpected public borrowing figures?",
+            "payout": 2.22,
+            "desc": "Following the release of preliminary fiscal data highlighting tighter revenue margins, opposition parties have indicated they are preparing an urgent question for the Treasury bench today.",
+            "result": "LOST",
+            "settled_at": "2026-12-06"
+        },
+        {
+            "id": "20261205090002",
+            "title": "Will the Scottish First Minister today announce a revised timeline for the rollout of rural digital broadband connectivity?",
+            "payout": 2.45,
+            "desc": "Amid mounting pressure from rural MSPs and agricultural stakeholders over delayed rollout milestones, rumors suggest the Scottish Government will issue a revised delivery schedule today.",
+            "result": "LOST",
+            "settled_at": "2026-12-06"
+        },
+        {
+            "id": "20261205090003",
+            "title": "Will Network Rail implement emergency speed restrictions on key English Midlands routes today due to high wind warnings?",
+            "payout": 1.85,
+            "desc": "With the Met Office issuing localized weather alerts for high gusts across the Midlands, rail operators are reviewing contingency measures ahead of the afternoon commuter peak.",
+            "result": "LOST",
+            "settled_at": "2026-12-06"
+        },
+        {
+            "id": "20261205090004",
+            "title": "Will the UN Security Council schedule an emergency consultative session today following a major diplomatic escalation in Eastern Europe?",
+            "payout": 2.11,
+            "desc": "Following intense overnight diplomatic exchanges and calls from several member states, diplomatic sources hint that an emergency consultation could be called before the close of business.",
+            "result": "LOST",
+            "settled_at": "2026-12-06"
+        },
+        {
+            "id": "20261205090005",
+            "title": "Will the US State Department announce new targeted sanctions on international shipping entities before the end of the trading day?",
+            "payout": 1.98,
+            "desc": "Washington insiders report that ongoing inter-agency reviews regarding maritime compliance frameworks are nearing completion, with an announcement widely expected this afternoon.",
+            "result": "LOST",
+            "settled_at": "2026-12-06"
         }
     ],
-    "last_update": "2026-12-05 05:25"
+    "last_update": "2026-12-06 05:00"
 }
