@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261212120001",
-            "title": "Will the UK Chancellor make an unscheduled statement in the House of Commons regarding inflation figures today?",
+            "id": "20261213120001",
+            "title": "Will the UK Chancellor confirm a winter energy support package during today's Treasury media round?",
             "payout": 2.11,
-            "desc": "Market volatility following overnight currency shifts has fueled speculation that the Treasury may break protocol to reassure investors before markets close."
+            "desc": "Rising fuel poverty concerns and intense lobbying from backbenchers have fueled speculation that the Treasury may introduce targeted relief before the weekend."
         },
         {
-            "id": "20261212120002",
-            "title": "Will the Scottish First Minister face a vote of no confidence motion tabled by opposition MSPs before the close of Holyrood today?",
+            "id": "20261213120002",
+            "title": "Will the Scottish First Minister announce a freeze on public sector recruitment before the close of Holyrood today?",
             "payout": 2.38,
-            "desc": "Rival party leaders have spent the morning locked in emergency caucus talks following leaked ministerial correspondence, threatening an immediate parliamentary showdown."
+            "desc": "Leaked financial forecasts point to a worsening budget shortfall, leading insiders to suggest an emergency fiscal constraint announcement is imminent."
         },
         {
-            "id": "20261212120003",
-            "title": "Will Network Rail announce complete cancellations on the West Coast Main Line due to emergency engineering works before midnight today?",
+            "id": "20261213120003",
+            "title": "Will Network Rail implement nationwide speed restrictions on the East Coast Main Line due to forecasted extreme weather before midnight today?",
             "payout": 1.9,
-            "desc": "Critical track infrastructure faults detected near major junctions have engineers warning that preventative full-line closures might be enforced immediately."
+            "desc": "Severe weather alerts warning of high winds and torrential rain have maintenance teams on high alert, with emergency operational protocols ready to deploy."
         },
         {
-            "id": "20261212120004",
-            "title": "Will the UN General Assembly hold an emergency session on the escalating humanitarian corridor crisis before the day ends?",
+            "id": "20261213120004",
+            "title": "Will the UN Security Council vote on a binding resolution for the contested border zone before today's session concludes?",
             "payout": 1.75,
-            "desc": "Unprecedented regional blockades have prompted a coalition of member states to formally request an urgent plenary floor vote before midnight."
+            "desc": "Diplomatic pressure has reached a boiling point following overnight skirmishes, and Western delegates are pushing for an immediate floor vote."
         },
         {
-            "id": "20261212120005",
-            "title": "Will international mediators in Geneva announce a finalized ceasefire framework before today's press briefing concludes?",
+            "id": "20261213120005",
+            "title": "Will international climate envoys in Geneva release an extended draft treaty before today's press briefing ends?",
             "payout": 2.22,
-            "desc": "Insider reports suggest marathon overnight negotiations have overcome key territorial sticking points, making an imminent joint communique highly likely today."
+            "desc": "Overnight breakthroughs on carbon credit accounting have put negotiators on track to unveil a revised text ahead of schedule."
         }
     ],
     "history": [
@@ -8841,7 +8841,47 @@
             "desc": "Insiders report that breakthrough compromises on carbon-credit verification frameworks are nearing completion, pointing toward an imminent high-level press briefing.",
             "result": "LOST",
             "settled_at": "2026-12-12"
+        },
+        {
+            "id": "20261212120001",
+            "title": "Will the UK Chancellor make an unscheduled statement in the House of Commons regarding inflation figures today?",
+            "payout": 2.11,
+            "desc": "Market volatility following overnight currency shifts has fueled speculation that the Treasury may break protocol to reassure investors before markets close.",
+            "result": "LOST",
+            "settled_at": "2026-12-13"
+        },
+        {
+            "id": "20261212120002",
+            "title": "Will the Scottish First Minister face a vote of no confidence motion tabled by opposition MSPs before the close of Holyrood today?",
+            "payout": 2.38,
+            "desc": "Rival party leaders have spent the morning locked in emergency caucus talks following leaked ministerial correspondence, threatening an immediate parliamentary showdown.",
+            "result": "LOST",
+            "settled_at": "2026-12-13"
+        },
+        {
+            "id": "20261212120003",
+            "title": "Will Network Rail announce complete cancellations on the West Coast Main Line due to emergency engineering works before midnight today?",
+            "payout": 1.9,
+            "desc": "Critical track infrastructure faults detected near major junctions have engineers warning that preventative full-line closures might be enforced immediately.",
+            "result": "LOST",
+            "settled_at": "2026-12-13"
+        },
+        {
+            "id": "20261212120004",
+            "title": "Will the UN General Assembly hold an emergency session on the escalating humanitarian corridor crisis before the day ends?",
+            "payout": 1.75,
+            "desc": "Unprecedented regional blockades have prompted a coalition of member states to formally request an urgent plenary floor vote before midnight.",
+            "result": "LOST",
+            "settled_at": "2026-12-13"
+        },
+        {
+            "id": "20261212120005",
+            "title": "Will international mediators in Geneva announce a finalized ceasefire framework before today's press briefing concludes?",
+            "payout": 2.22,
+            "desc": "Insider reports suggest marathon overnight negotiations have overcome key territorial sticking points, making an imminent joint communique highly likely today.",
+            "result": "LOST",
+            "settled_at": "2026-12-13"
         }
     ],
-    "last_update": "2026-12-12 13:05"
+    "last_update": "2026-12-13 10:58"
 }
