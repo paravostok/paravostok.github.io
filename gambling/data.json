@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261214120001",
-            "title": "Will the UK Chancellor announce an emergency business rates relief package during today's Treasury questions in Parliament?",
-            "payout": 2.11,
-            "desc": "Amid mounting pressure from high street retailers facing surging operational costs ahead of the Christmas shopping peak, Westminster insiders speculate a fiscal intervention could be dropped today."
-        },
-        {
-            "id": "20261214120002",
-            "title": "Will the Scottish First Minister confirm a revised timeline for the dualling of the A9 during today's parliamentary session at Holyrood?",
-            "payout": 2.38,
-            "desc": "Transport Scotland has faced intense scrutiny from opposition parties, leading to rumors that a long-awaited updated delivery schedule will be presented to MSPs this afternoon."
-        },
-        {
-            "id": "20261214120003",
-            "title": "Will HS2 Ltd or the Department for Transport make an official announcement today regarding the redevelopment plans for Euston station?",
-            "payout": 1.9,
-            "desc": "Private sector investment talks have reportedly reached a critical juncture, with transport journalists hinting at a major policy update regarding the central London terminus before the close of business."
-        },
-        {
-            "id": "20261214120004",
-            "title": "Will the UN Security Council vote on a newly drafted humanitarian corridor resolution for the ongoing Middle East crisis before midnight?",
-            "payout": 1.75,
-            "desc": "Intense back-channel diplomacy in New York over the weekend has brought Western and Arab delegates close to a consensus text, raising expectations for an urgent floor vote today."
-        },
-        {
-            "id": "20261214120005",
-            "title": "Will European Union trade ministers reach a consensus and sign off on the updated Mercosur trade framework during today's Brussels summit?",
+            "id": "20261216120001",
+            "title": "Will the UK Chancellor announce a new windfall tax on energy companies during today's Treasury statement?",
             "payout": 2.22,
-            "desc": "With final-hour concessions offered on environmental safeguards, French agricultural opposition is being heavily tested, and negotiators are pushing for a formal ratification vote before tonight's press conference."
+            "desc": "Reports from Whitehall suggest mounting pressure from backbenchers to bridge the fiscal gap, leading to speculation that an unexpected energy levy might be dropped today."
+        },
+        {
+            "id": "20261216120002",
+            "title": "Will the Scottish First Minister face a motion of no confidence following today's heated exchanges at Holyrood?",
+            "payout": 2.38,
+            "desc": "Opposition leaders have threatened emergency parliamentary measures over the handling of public sector pay disputes, with rumors swirling of a tabled vote today."
+        },
+        {
+            "id": "20261216120003",
+            "title": "Will Network Rail and the RMT union reach a formal agreement to avert upcoming rail strikes by the end of today?",
+            "payout": 1.9,
+            "desc": "Acas-mediated talks have entered a critical final phase, with transport correspondents hinting that an eleventh-hour deal could be announced before close of business."
+        },
+        {
+            "id": "20261216120004",
+            "title": "Will the UN General Assembly hold an emergency session today regarding the humanitarian crisis in Sudan?",
+            "payout": 1.75,
+            "desc": "Diplomatic pressure from African Union member states has intensified overnight, making a sudden emergency procedural vote highly likely in New York today."
+        },
+        {
+            "id": "20261216120005",
+            "title": "Will the International Court of Justice issue an emergency legally binding injunction on the ongoing border dispute before midnight?",
+            "payout": 2.11,
+            "desc": "Legal clerks in The Hague have signaled that a fast-tracked panel decision concerning escalating regional tensions is ready for immediate release today."
         }
     ],
     "history": [
@@ -8921,7 +8921,47 @@
             "desc": "Overnight breakthroughs on carbon credit accounting have put negotiators on track to unveil a revised text ahead of schedule.",
             "result": "LOST",
             "settled_at": "2026-12-14"
+        },
+        {
+            "id": "20261214120001",
+            "title": "Will the UK Chancellor announce an emergency business rates relief package during today's Treasury questions in Parliament?",
+            "payout": 2.11,
+            "desc": "Amid mounting pressure from high street retailers facing surging operational costs ahead of the Christmas shopping peak, Westminster insiders speculate a fiscal intervention could be dropped today.",
+            "result": "LOST",
+            "settled_at": "2026-12-16"
+        },
+        {
+            "id": "20261214120002",
+            "title": "Will the Scottish First Minister confirm a revised timeline for the dualling of the A9 during today's parliamentary session at Holyrood?",
+            "payout": 2.38,
+            "desc": "Transport Scotland has faced intense scrutiny from opposition parties, leading to rumors that a long-awaited updated delivery schedule will be presented to MSPs this afternoon.",
+            "result": "LOST",
+            "settled_at": "2026-12-16"
+        },
+        {
+            "id": "20261214120003",
+            "title": "Will HS2 Ltd or the Department for Transport make an official announcement today regarding the redevelopment plans for Euston station?",
+            "payout": 1.9,
+            "desc": "Private sector investment talks have reportedly reached a critical juncture, with transport journalists hinting at a major policy update regarding the central London terminus before the close of business.",
+            "result": "LOST",
+            "settled_at": "2026-12-16"
+        },
+        {
+            "id": "20261214120004",
+            "title": "Will the UN Security Council vote on a newly drafted humanitarian corridor resolution for the ongoing Middle East crisis before midnight?",
+            "payout": 1.75,
+            "desc": "Intense back-channel diplomacy in New York over the weekend has brought Western and Arab delegates close to a consensus text, raising expectations for an urgent floor vote today.",
+            "result": "LOST",
+            "settled_at": "2026-12-16"
+        },
+        {
+            "id": "20261214120005",
+            "title": "Will European Union trade ministers reach a consensus and sign off on the updated Mercosur trade framework during today's Brussels summit?",
+            "payout": 2.22,
+            "desc": "With final-hour concessions offered on environmental safeguards, French agricultural opposition is being heavily tested, and negotiators are pushing for a formal ratification vote before tonight's press conference.",
+            "result": "LOST",
+            "settled_at": "2026-12-16"
         }
     ],
-    "last_update": "2026-12-14 11:45"
+    "last_update": "2026-12-16 10:40"
 }
