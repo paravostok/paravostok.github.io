@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261216120001",
-            "title": "Will the UK Chancellor announce a new windfall tax on energy companies during today's Treasury statement?",
-            "payout": 2.22,
-            "desc": "Reports from Whitehall suggest mounting pressure from backbenchers to bridge the fiscal gap, leading to speculation that an unexpected energy levy might be dropped today."
-        },
-        {
-            "id": "20261216120002",
-            "title": "Will the Scottish First Minister face a motion of no confidence following today's heated exchanges at Holyrood?",
-            "payout": 2.38,
-            "desc": "Opposition leaders have threatened emergency parliamentary measures over the handling of public sector pay disputes, with rumors swirling of a tabled vote today."
-        },
-        {
-            "id": "20261216120003",
-            "title": "Will Network Rail and the RMT union reach a formal agreement to avert upcoming rail strikes by the end of today?",
+            "id": "20261217120001",
+            "title": "Will the UK Chancellor face an urgent question in the House of Commons regarding public sector borrowing figures today?",
             "payout": 1.9,
-            "desc": "Acas-mediated talks have entered a critical final phase, with transport correspondents hinting that an eleventh-hour deal could be announced before close of business."
+            "desc": "Office for National Statistics data leaks have sparked intense speculation that backbench MPs will force an urgent ministerial statement in Parliament before the end of the day."
         },
         {
-            "id": "20261216120004",
-            "title": "Will the UN General Assembly hold an emergency session today regarding the humanitarian crisis in Sudan?",
-            "payout": 1.75,
-            "desc": "Diplomatic pressure from African Union member states has intensified overnight, making a sudden emergency procedural vote highly likely in New York today."
+            "id": "20261217120002",
+            "title": "Will the Scottish First Minister announce a cabinet reshuffle during today's First Minister's Questions at Holyrood?",
+            "payout": 2.38,
+            "desc": "Political editors in Edinburgh are reporting deep divisions within the coalition, fueling rumors that a major ministerial departure or restructuring will be revealed this afternoon."
         },
         {
-            "id": "20261216120005",
-            "title": "Will the International Court of Justice issue an emergency legally binding injunction on the ongoing border dispute before midnight?",
+            "id": "20261217120003",
+            "title": "Will the Department for Transport grant final planning approval for the lower Thames crossing project today?",
             "payout": 2.11,
-            "desc": "Legal clerks in The Hague have signaled that a fast-tracked panel decision concerning escalating regional tensions is ready for immediate release today."
+            "desc": "Industry insiders suggest the long-delayed infrastructure decision has finally landed on the Transport Secretary's desk with an expected sign-off before close of business."
+        },
+        {
+            "id": "20261217120004",
+            "title": "Will the UN Security Council vote on a joint resolution for a humanitarian ceasefire in the Middle East today?",
+            "payout": 1.75,
+            "desc": "Diplomatic sources in New York indicate that a newly revised draft resolution has garnered enough consensus to be rushed to a formal vote before midnight."
+        },
+        {
+            "id": "20261217120005",
+            "title": "Will international mediators announce a breakthrough in ongoing territorial peace negotiations in Eastern Europe today?",
+            "payout": 2.22,
+            "desc": "Behind-the-scenes talks hosted by neutral European delegates have reportedly reached a critical juncture, with a joint press briefing anticipated before day's end."
         }
     ],
     "history": [
@@ -8961,7 +8961,47 @@
             "desc": "With final-hour concessions offered on environmental safeguards, French agricultural opposition is being heavily tested, and negotiators are pushing for a formal ratification vote before tonight's press conference.",
             "result": "LOST",
             "settled_at": "2026-12-16"
+        },
+        {
+            "id": "20261216120001",
+            "title": "Will the UK Chancellor announce a new windfall tax on energy companies during today's Treasury statement?",
+            "payout": 2.22,
+            "desc": "Reports from Whitehall suggest mounting pressure from backbenchers to bridge the fiscal gap, leading to speculation that an unexpected energy levy might be dropped today.",
+            "result": "LOST",
+            "settled_at": "2026-12-17"
+        },
+        {
+            "id": "20261216120002",
+            "title": "Will the Scottish First Minister face a motion of no confidence following today's heated exchanges at Holyrood?",
+            "payout": 2.38,
+            "desc": "Opposition leaders have threatened emergency parliamentary measures over the handling of public sector pay disputes, with rumors swirling of a tabled vote today.",
+            "result": "LOST",
+            "settled_at": "2026-12-17"
+        },
+        {
+            "id": "20261216120003",
+            "title": "Will Network Rail and the RMT union reach a formal agreement to avert upcoming rail strikes by the end of today?",
+            "payout": 1.9,
+            "desc": "Acas-mediated talks have entered a critical final phase, with transport correspondents hinting that an eleventh-hour deal could be announced before close of business.",
+            "result": "LOST",
+            "settled_at": "2026-12-17"
+        },
+        {
+            "id": "20261216120004",
+            "title": "Will the UN General Assembly hold an emergency session today regarding the humanitarian crisis in Sudan?",
+            "payout": 1.75,
+            "desc": "Diplomatic pressure from African Union member states has intensified overnight, making a sudden emergency procedural vote highly likely in New York today.",
+            "result": "LOST",
+            "settled_at": "2026-12-17"
+        },
+        {
+            "id": "20261216120005",
+            "title": "Will the International Court of Justice issue an emergency legally binding injunction on the ongoing border dispute before midnight?",
+            "payout": 2.11,
+            "desc": "Legal clerks in The Hague have signaled that a fast-tracked panel decision concerning escalating regional tensions is ready for immediate release today.",
+            "result": "LOST",
+            "settled_at": "2026-12-17"
         }
     ],
-    "last_update": "2026-12-16 10:40"
+    "last_update": "2026-12-17 04:00"
 }
