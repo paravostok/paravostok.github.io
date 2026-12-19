@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261217120001",
-            "title": "Will the UK Chancellor face an urgent question in the House of Commons regarding public sector borrowing figures today?",
+            "id": "20261219120001",
+            "title": "Will the UK Chancellor publish the updated economic fiscal outlook ahead of the Christmas recess today?",
+            "payout": 1.85,
+            "desc": "Treasury insiders hint at a late-breaking independent fiscal assessment release before Parliament breaks for the holidays."
+        },
+        {
+            "id": "20261219120002",
+            "title": "Will the Scottish First Minister face a motion of no confidence from opposition parties at Holyrood today?",
+            "payout": 2.45,
+            "desc": "Escalating tensions over public sector funding have prompted murmurs of an emergency cross-party motion being tabled this afternoon."
+        },
+        {
+            "id": "20261219120003",
+            "title": "Will the Department for Transport announce emergency funding to clear major rail disruptions today?",
+            "payout": 2.1,
+            "desc": "Severe weather warnings and ongoing industrial unrest have put immense pressure on the Transport Secretary to unveil a rapid response package."
+        },
+        {
+            "id": "20261219120004",
+            "title": "Will the UN Security Council vote on an emergency resolution regarding maritime security today?",
             "payout": 1.9,
-            "desc": "Office for National Statistics data leaks have sparked intense speculation that backbench MPs will force an urgent ministerial statement in Parliament before the end of the day."
+            "desc": "Following recent escalation incidents in key international shipping lanes, diplomats in New York are pushing for an expedited emergency vote."
         },
         {
-            "id": "20261217120002",
-            "title": "Will the Scottish First Minister announce a cabinet reshuffle during today's First Minister's Questions at Holyrood?",
-            "payout": 2.38,
-            "desc": "Political editors in Edinburgh are reporting deep divisions within the coalition, fueling rumors that a major ministerial departure or restructuring will be revealed this afternoon."
-        },
-        {
-            "id": "20261217120003",
-            "title": "Will the Department for Transport grant final planning approval for the lower Thames crossing project today?",
-            "payout": 2.11,
-            "desc": "Industry insiders suggest the long-delayed infrastructure decision has finally landed on the Transport Secretary's desk with an expected sign-off before close of business."
-        },
-        {
-            "id": "20261217120004",
-            "title": "Will the UN Security Council vote on a joint resolution for a humanitarian ceasefire in the Middle East today?",
-            "payout": 1.75,
-            "desc": "Diplomatic sources in New York indicate that a newly revised draft resolution has garnered enough consensus to be rushed to a formal vote before midnight."
-        },
-        {
-            "id": "20261217120005",
-            "title": "Will international mediators announce a breakthrough in ongoing territorial peace negotiations in Eastern Europe today?",
-            "payout": 2.22,
-            "desc": "Behind-the-scenes talks hosted by neutral European delegates have reportedly reached a critical juncture, with a joint press briefing anticipated before day's end."
+            "id": "20261219120005",
+            "title": "Will international climate envoys reach a consensus on the final text of the transitional energy pact today?",
+            "payout": 2.25,
+            "desc": "Overtime negotiations are reportedly down to the wire in Geneva, with a plenary session scheduled for a final verdict before midnight."
         }
     ],
     "history": [
@@ -9001,7 +9001,47 @@
             "desc": "Legal clerks in The Hague have signaled that a fast-tracked panel decision concerning escalating regional tensions is ready for immediate release today.",
             "result": "LOST",
             "settled_at": "2026-12-17"
+        },
+        {
+            "id": "20261217120001",
+            "title": "Will the UK Chancellor face an urgent question in the House of Commons regarding public sector borrowing figures today?",
+            "payout": 1.9,
+            "desc": "Office for National Statistics data leaks have sparked intense speculation that backbench MPs will force an urgent ministerial statement in Parliament before the end of the day.",
+            "result": "LOST",
+            "settled_at": "2026-12-19"
+        },
+        {
+            "id": "20261217120002",
+            "title": "Will the Scottish First Minister announce a cabinet reshuffle during today's First Minister's Questions at Holyrood?",
+            "payout": 2.38,
+            "desc": "Political editors in Edinburgh are reporting deep divisions within the coalition, fueling rumors that a major ministerial departure or restructuring will be revealed this afternoon.",
+            "result": "LOST",
+            "settled_at": "2026-12-19"
+        },
+        {
+            "id": "20261217120003",
+            "title": "Will the Department for Transport grant final planning approval for the lower Thames crossing project today?",
+            "payout": 2.11,
+            "desc": "Industry insiders suggest the long-delayed infrastructure decision has finally landed on the Transport Secretary's desk with an expected sign-off before close of business.",
+            "result": "LOST",
+            "settled_at": "2026-12-19"
+        },
+        {
+            "id": "20261217120004",
+            "title": "Will the UN Security Council vote on a joint resolution for a humanitarian ceasefire in the Middle East today?",
+            "payout": 1.75,
+            "desc": "Diplomatic sources in New York indicate that a newly revised draft resolution has garnered enough consensus to be rushed to a formal vote before midnight.",
+            "result": "LOST",
+            "settled_at": "2026-12-19"
+        },
+        {
+            "id": "20261217120005",
+            "title": "Will international mediators announce a breakthrough in ongoing territorial peace negotiations in Eastern Europe today?",
+            "payout": 2.22,
+            "desc": "Behind-the-scenes talks hosted by neutral European delegates have reportedly reached a critical juncture, with a joint press briefing anticipated before day's end.",
+            "result": "LOST",
+            "settled_at": "2026-12-19"
         }
     ],
-    "last_update": "2026-12-17 04:00"
+    "last_update": "2026-12-19 03:17"
 }
