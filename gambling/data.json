@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261220120001",
-            "title": "Will the UK Prime Minister issue an emergency Christmas address regarding ongoing NHS winter pressures today?",
-            "payout": 2.15,
-            "desc": "With A&E waiting times hitting new winter peaks, Downing Street sources suggest an unscripted ministerial update could be dropped before the weekend wind-down."
+            "id": "20261221120001",
+            "title": "Will the UK Prime Minister hold an emergency Downing Street press briefing regarding escalating winter travel disruptions before end of day?",
+            "payout": 2.11,
+            "desc": "With severe weather warnings continuing to cripple transport hubs across the country, political editors report that Number 10 is considering a direct address to reassure holiday travelers."
         },
         {
-            "id": "20261220120002",
-            "title": "Will the Scottish First Minister announce an emergency support package for remote ferry services before end of day?",
+            "id": "20261221120002",
+            "title": "Will the Scottish First Minister announce emergency financial aid for island communities cut off by ferry cancellations today?",
             "payout": 1.9,
-            "desc": "Severe winter storms have battered West Coast ferry links, putting immense pressure on Transport Scotland to unlock contingency funds today."
+            "desc": "Continued adverse weather conditions across the west coast have sparked intense criticism from opposition MSPs, putting immense pressure on the Scottish Government to unlock contingency funds before midnight."
         },
         {
-            "id": "20261220120003",
-            "title": "Will Network Rail declare a red-alert network status for UK cross-country lines due to severe weather alerts today?",
-            "payout": 2.45,
-            "desc": "Met Office amber warnings for wind and rain across southern and central England have transport executives considering unprecedented weekend cancellations."
+            "id": "20261221120003",
+            "title": "Will Network Rail issue a nationwide 'Do Not Travel' advisory for major cross-country routes before the evening rush hour?",
+            "payout": 2.47,
+            "desc": "Persistent high winds and heavy rainfall warnings from the Met Office have rail executives in crisis talks over whether to preemptively shut down key arterial lines."
         },
         {
-            "id": "20261220120004",
-            "title": "Will the UN General Assembly convene an emergency session on the ongoing humanitarian crisis in East Africa today?",
-            "payout": 2.25,
-            "desc": "Diplomatic pressure from regional blocs has intensified overnight, with a push to secure a quorum for a Saturday emergency session."
+            "id": "20261221120004",
+            "title": "Will the UN Security Council schedule an emergency closed-door session on the humanitarian corridor crisis in Eastern Europe today?",
+            "payout": 2.22,
+            "desc": "Diplomatic sources at the UN headquarters indicate that a permanent member state has formally requested urgent consultations following overnight escalation reports."
         },
         {
-            "id": "20261220120005",
-            "title": "Will international mediators announce a breakthrough in the ongoing ceasefire talks in the Horn of Africa today?",
-            "payout": 2.8,
-            "desc": "Talks in Addis Ababa have reportedly extended past the midnight deadline, with delegates signaling a joint communique might be ready for afternoon release."
+            "id": "20261221120005",
+            "title": "Will international mediators in Geneva release a joint text draft for a regional ceasefire agreement before the end of the day?",
+            "payout": 2.85,
+            "desc": "Delegates involved in the protracted talks have reportedly made unexpected headway through the weekend, raising hopes for a formal status update or draft release before nightfall."
         }
     ],
     "history": [
@@ -9081,7 +9081,47 @@
             "desc": "Overtime negotiations are reportedly down to the wire in Geneva, with a plenary session scheduled for a final verdict before midnight.",
             "result": "LOST",
             "settled_at": "2026-12-20"
+        },
+        {
+            "id": "20261220120001",
+            "title": "Will the UK Prime Minister issue an emergency Christmas address regarding ongoing NHS winter pressures today?",
+            "payout": 2.15,
+            "desc": "With A&E waiting times hitting new winter peaks, Downing Street sources suggest an unscripted ministerial update could be dropped before the weekend wind-down.",
+            "result": "LOST",
+            "settled_at": "2026-12-21"
+        },
+        {
+            "id": "20261220120002",
+            "title": "Will the Scottish First Minister announce an emergency support package for remote ferry services before end of day?",
+            "payout": 1.9,
+            "desc": "Severe winter storms have battered West Coast ferry links, putting immense pressure on Transport Scotland to unlock contingency funds today.",
+            "result": "LOST",
+            "settled_at": "2026-12-21"
+        },
+        {
+            "id": "20261220120003",
+            "title": "Will Network Rail declare a red-alert network status for UK cross-country lines due to severe weather alerts today?",
+            "payout": 2.45,
+            "desc": "Met Office amber warnings for wind and rain across southern and central England have transport executives considering unprecedented weekend cancellations.",
+            "result": "LOST",
+            "settled_at": "2026-12-21"
+        },
+        {
+            "id": "20261220120004",
+            "title": "Will the UN General Assembly convene an emergency session on the ongoing humanitarian crisis in East Africa today?",
+            "payout": 2.25,
+            "desc": "Diplomatic pressure from regional blocs has intensified overnight, with a push to secure a quorum for a Saturday emergency session.",
+            "result": "LOST",
+            "settled_at": "2026-12-21"
+        },
+        {
+            "id": "20261220120005",
+            "title": "Will international mediators announce a breakthrough in the ongoing ceasefire talks in the Horn of Africa today?",
+            "payout": 2.8,
+            "desc": "Talks in Addis Ababa have reportedly extended past the midnight deadline, with delegates signaling a joint communique might be ready for afternoon release.",
+            "result": "LOST",
+            "settled_at": "2026-12-21"
         }
     ],
-    "last_update": "2026-12-20 02:58"
+    "last_update": "2026-12-21 03:19"
 }
