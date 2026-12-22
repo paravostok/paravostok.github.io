@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261221120001",
-            "title": "Will the UK Prime Minister hold an emergency Downing Street press briefing regarding escalating winter travel disruptions before end of day?",
+            "id": "20261222120001",
+            "title": "Will the UK Chancellor hold an unscheduled press conference regarding retail sector pressures before the end of the day?",
+            "payout": 2.37,
+            "desc": "Following disappointing pre-Christmas sales data and urgent lobbying from major high-street retailers, rumors are swirling in Westminster that the Treasury may address business rates today."
+        },
+        {
+            "id": "20261222120002",
+            "title": "Will the Scottish First Minister announce an emergency winter heating support package for vulnerable households before midnight?",
+            "payout": 1.95,
+            "desc": "With severe cold weather alerts continuing across Scotland, anti-poverty campaigners have ramped up pressure on Holyrood to deploy remaining contingency funds today."
+        },
+        {
+            "id": "20261222120003",
+            "title": "Will HS2 Ltd or the Department for Transport release an official update on northern leg infrastructure repurposing today?",
             "payout": 2.11,
-            "desc": "With severe weather warnings continuing to cripple transport hubs across the country, political editors report that Number 10 is considering a direct address to reassure holiday travelers."
+            "desc": "Transport journalists indicate that a long-awaited strategic review detailing alternative regional transit funding is due to be cleared for public release before the evening news cycle."
         },
         {
-            "id": "20261221120002",
-            "title": "Will the Scottish First Minister announce emergency financial aid for island communities cut off by ferry cancellations today?",
-            "payout": 1.9,
-            "desc": "Continued adverse weather conditions across the west coast have sparked intense criticism from opposition MSPs, putting immense pressure on the Scottish Government to unlock contingency funds before midnight."
+            "id": "20261222120004",
+            "title": "Will the UN General Assembly schedule an emergency procedural vote on humanitarian aid access before the close of business?",
+            "payout": 2.53,
+            "desc": "Ongoing diplomatic friction regarding cross-border supply lines has prompted a bloc of member states to push for a rapid emergency resolution vote today at UN headquarters."
         },
         {
-            "id": "20261221120003",
-            "title": "Will Network Rail issue a nationwide 'Do Not Travel' advisory for major cross-country routes before the evening rush hour?",
-            "payout": 2.47,
-            "desc": "Persistent high winds and heavy rainfall warnings from the Met Office have rail executives in crisis talks over whether to preemptively shut down key arterial lines."
-        },
-        {
-            "id": "20261221120004",
-            "title": "Will the UN Security Council schedule an emergency closed-door session on the humanitarian corridor crisis in Eastern Europe today?",
-            "payout": 2.22,
-            "desc": "Diplomatic sources at the UN headquarters indicate that a permanent member state has formally requested urgent consultations following overnight escalation reports."
-        },
-        {
-            "id": "20261221120005",
-            "title": "Will international mediators in Geneva release a joint text draft for a regional ceasefire agreement before the end of the day?",
+            "id": "20261222120005",
+            "title": "Will international monitors release a joint verification report on the Eastern European border ceasefire monitoring mechanism today?",
             "payout": 2.85,
-            "desc": "Delegates involved in the protracted talks have reportedly made unexpected headway through the weekend, raising hopes for a formal status update or draft release before nightfall."
+            "desc": "Observers on the ground have reportedly concluded their initial fact-finding mission, and diplomatic channels suggest a preliminary compliance update could be published before nightfall."
         }
     ],
     "history": [
@@ -9121,7 +9121,47 @@
             "desc": "Talks in Addis Ababa have reportedly extended past the midnight deadline, with delegates signaling a joint communique might be ready for afternoon release.",
             "result": "LOST",
             "settled_at": "2026-12-21"
+        },
+        {
+            "id": "20261221120001",
+            "title": "Will the UK Prime Minister hold an emergency Downing Street press briefing regarding escalating winter travel disruptions before end of day?",
+            "payout": 2.11,
+            "desc": "With severe weather warnings continuing to cripple transport hubs across the country, political editors report that Number 10 is considering a direct address to reassure holiday travelers.",
+            "result": "LOST",
+            "settled_at": "2026-12-22"
+        },
+        {
+            "id": "20261221120002",
+            "title": "Will the Scottish First Minister announce emergency financial aid for island communities cut off by ferry cancellations today?",
+            "payout": 1.9,
+            "desc": "Continued adverse weather conditions across the west coast have sparked intense criticism from opposition MSPs, putting immense pressure on the Scottish Government to unlock contingency funds before midnight.",
+            "result": "LOST",
+            "settled_at": "2026-12-22"
+        },
+        {
+            "id": "20261221120003",
+            "title": "Will Network Rail issue a nationwide 'Do Not Travel' advisory for major cross-country routes before the evening rush hour?",
+            "payout": 2.47,
+            "desc": "Persistent high winds and heavy rainfall warnings from the Met Office have rail executives in crisis talks over whether to preemptively shut down key arterial lines.",
+            "result": "LOST",
+            "settled_at": "2026-12-22"
+        },
+        {
+            "id": "20261221120004",
+            "title": "Will the UN Security Council schedule an emergency closed-door session on the humanitarian corridor crisis in Eastern Europe today?",
+            "payout": 2.22,
+            "desc": "Diplomatic sources at the UN headquarters indicate that a permanent member state has formally requested urgent consultations following overnight escalation reports.",
+            "result": "LOST",
+            "settled_at": "2026-12-22"
+        },
+        {
+            "id": "20261221120005",
+            "title": "Will international mediators in Geneva release a joint text draft for a regional ceasefire agreement before the end of the day?",
+            "payout": 2.85,
+            "desc": "Delegates involved in the protracted talks have reportedly made unexpected headway through the weekend, raising hopes for a formal status update or draft release before nightfall.",
+            "result": "LOST",
+            "settled_at": "2026-12-22"
         }
     ],
-    "last_update": "2026-12-21 03:19"
+    "last_update": "2026-12-22 04:58"
 }
