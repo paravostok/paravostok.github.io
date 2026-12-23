@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261222120001",
-            "title": "Will the UK Chancellor hold an unscheduled press conference regarding retail sector pressures before the end of the day?",
-            "payout": 2.37,
-            "desc": "Following disappointing pre-Christmas sales data and urgent lobbying from major high-street retailers, rumors are swirling in Westminster that the Treasury may address business rates today."
-        },
-        {
-            "id": "20261222120002",
-            "title": "Will the Scottish First Minister announce an emergency winter heating support package for vulnerable households before midnight?",
-            "payout": 1.95,
-            "desc": "With severe cold weather alerts continuing across Scotland, anti-poverty campaigners have ramped up pressure on Holyrood to deploy remaining contingency funds today."
-        },
-        {
-            "id": "20261222120003",
-            "title": "Will HS2 Ltd or the Department for Transport release an official update on northern leg infrastructure repurposing today?",
+            "id": "20261223120001",
+            "title": "Will the UK Treasury issue a statement regarding energy price cap adjustments before the end of the day?",
             "payout": 2.11,
-            "desc": "Transport journalists indicate that a long-awaited strategic review detailing alternative regional transit funding is due to be cleared for public release before the evening news cycle."
+            "desc": "With consumer energy advocacy groups demanding immediate intervention ahead of the late-winter freeze, Whitehall sources suggest a Treasury briefing may address the cap before close of business."
         },
         {
-            "id": "20261222120004",
-            "title": "Will the UN General Assembly schedule an emergency procedural vote on humanitarian aid access before the close of business?",
+            "id": "20261223120002",
+            "title": "Will the Scottish First Minister announce an emergency allocation for rural transport links before midnight?",
+            "payout": 2.37,
+            "desc": "Following widespread disruption across Highland road and rail networks from recent storms, local councils have escalated calls for immediate emergency funding from Holyrood today."
+        },
+        {
+            "id": "20261223120003",
+            "title": "Will Network Rail publish an unbudgeted emergency repair schedule for Southern rail lines today?",
             "payout": 2.53,
-            "desc": "Ongoing diplomatic friction regarding cross-border supply lines has prompted a bloc of member states to push for a rapid emergency resolution vote today at UN headquarters."
+            "desc": "Commuter unions and regional MPs have demanded an urgent action plan following consecutive days of major signaling failures affecting key commuter corridors into London."
         },
         {
-            "id": "20261222120005",
-            "title": "Will international monitors release a joint verification report on the Eastern European border ceasefire monitoring mechanism today?",
+            "id": "20261223120004",
+            "title": "Will the UN Security Council hold an emergency closed-door session on maritime logistics security before the close of business?",
+            "payout": 1.95,
+            "desc": "Rising tensions and fresh disruptions along critical international shipping lanes have prompted several member states to request an immediate confidential consultation at UN headquarters."
+        },
+        {
+            "id": "20261223120005",
+            "title": "Will international mediators release an updated framework proposal for the ongoing diplomatic talks before nightfall?",
             "payout": 2.85,
-            "desc": "Observers on the ground have reportedly concluded their initial fact-finding mission, and diplomatic channels suggest a preliminary compliance update could be published before nightfall."
+            "desc": "Negotiators meeting behind closed doors in Geneva have reportedly made incremental progress, raising expectations that a consolidated draft document could be made public today."
         }
     ],
     "history": [
@@ -9161,7 +9161,47 @@
             "desc": "Delegates involved in the protracted talks have reportedly made unexpected headway through the weekend, raising hopes for a formal status update or draft release before nightfall.",
             "result": "LOST",
             "settled_at": "2026-12-22"
+        },
+        {
+            "id": "20261222120001",
+            "title": "Will the UK Chancellor hold an unscheduled press conference regarding retail sector pressures before the end of the day?",
+            "payout": 2.37,
+            "desc": "Following disappointing pre-Christmas sales data and urgent lobbying from major high-street retailers, rumors are swirling in Westminster that the Treasury may address business rates today.",
+            "result": "LOST",
+            "settled_at": "2026-12-23"
+        },
+        {
+            "id": "20261222120002",
+            "title": "Will the Scottish First Minister announce an emergency winter heating support package for vulnerable households before midnight?",
+            "payout": 1.95,
+            "desc": "With severe cold weather alerts continuing across Scotland, anti-poverty campaigners have ramped up pressure on Holyrood to deploy remaining contingency funds today.",
+            "result": "LOST",
+            "settled_at": "2026-12-23"
+        },
+        {
+            "id": "20261222120003",
+            "title": "Will HS2 Ltd or the Department for Transport release an official update on northern leg infrastructure repurposing today?",
+            "payout": 2.11,
+            "desc": "Transport journalists indicate that a long-awaited strategic review detailing alternative regional transit funding is due to be cleared for public release before the evening news cycle.",
+            "result": "LOST",
+            "settled_at": "2026-12-23"
+        },
+        {
+            "id": "20261222120004",
+            "title": "Will the UN General Assembly schedule an emergency procedural vote on humanitarian aid access before the close of business?",
+            "payout": 2.53,
+            "desc": "Ongoing diplomatic friction regarding cross-border supply lines has prompted a bloc of member states to push for a rapid emergency resolution vote today at UN headquarters.",
+            "result": "LOST",
+            "settled_at": "2026-12-23"
+        },
+        {
+            "id": "20261222120005",
+            "title": "Will international monitors release a joint verification report on the Eastern European border ceasefire monitoring mechanism today?",
+            "payout": 2.85,
+            "desc": "Observers on the ground have reportedly concluded their initial fact-finding mission, and diplomatic channels suggest a preliminary compliance update could be published before nightfall.",
+            "result": "LOST",
+            "settled_at": "2026-12-23"
         }
     ],
-    "last_update": "2026-12-22 04:58"
+    "last_update": "2026-12-23 04:11"
 }
