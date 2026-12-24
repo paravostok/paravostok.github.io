@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261223120001",
-            "title": "Will the UK Treasury issue a statement regarding energy price cap adjustments before the end of the day?",
+            "id": "20261224080001",
+            "title": "Will the UK Prime Minister issue a formal Christmas Eve address regarding NHS winter pressures before 5 PM?",
             "payout": 2.11,
-            "desc": "With consumer energy advocacy groups demanding immediate intervention ahead of the late-winter freeze, Whitehall sources suggest a Treasury briefing may address the cap before close of business."
+            "desc": "With emergency departments reporting exceptionally high demand and acute bed shortages heading into Christmas Day, Downing Street insiders suggest a direct message from the PM may be released to reassure the public."
         },
         {
-            "id": "20261223120002",
-            "title": "Will the Scottish First Minister announce an emergency allocation for rural transport links before midnight?",
-            "payout": 2.37,
-            "desc": "Following widespread disruption across Highland road and rail networks from recent storms, local councils have escalated calls for immediate emergency funding from Holyrood today."
-        },
-        {
-            "id": "20261223120003",
-            "title": "Will Network Rail publish an unbudgeted emergency repair schedule for Southern rail lines today?",
+            "id": "20261224080002",
+            "title": "Will the Scottish First Minister announce an emergency support package for festive hospitality businesses before midnight?",
             "payout": 2.53,
-            "desc": "Commuter unions and regional MPs have demanded an urgent action plan following consecutive days of major signaling failures affecting key commuter corridors into London."
+            "desc": "Following widespread industry complaints over last-minute cancellations and severe weather impacting late-December footfall, trade bodies have ramped up pressure on Bute House for immediate fiscal relief today."
         },
         {
-            "id": "20261223120004",
-            "title": "Will the UN Security Council hold an emergency closed-door session on maritime logistics security before the close of business?",
-            "payout": 1.95,
-            "desc": "Rising tensions and fresh disruptions along critical international shipping lanes have prompted several member states to request an immediate confidential consultation at UN headquarters."
+            "id": "20261224080003",
+            "title": "Will Network Rail declare a temporary nationwide speed restriction or emergency timetable adjustment ahead of Christmas Day travel surges?",
+            "payout": 1.9,
+            "desc": "With severe weather warnings covering multiple major trunk routes and lingering signal faults, transport officials are weighing up whether to enforce emergency safety caps before peak holiday travel concludes."
         },
         {
-            "id": "20261223120005",
-            "title": "Will international mediators release an updated framework proposal for the ongoing diplomatic talks before nightfall?",
-            "payout": 2.85,
-            "desc": "Negotiators meeting behind closed doors in Geneva have reportedly made incremental progress, raising expectations that a consolidated draft document could be made public today."
+            "id": "20261224080004",
+            "title": "Will the UN Secretary-General issue an urgent Christmas Eve appeal for a temporary holiday ceasefire in active conflict zones before the end of the day?",
+            "payout": 1.78,
+            "desc": "Diplomatic circles indicate that a high-level humanitarian statement calling for a holiday truce in ongoing international flashpoints is being prepared for immediate release."
+        },
+        {
+            "id": "20261224080005",
+            "title": "Will international monitors release an emergency safety assessment on maritime traffic through the Bab el-Mandeb strait today?",
+            "payout": 2.37,
+            "desc": "Following unconfirmed reports of security incidents near the southern Red Sea shipping corridor, naval coalition partners are under pressure to provide an updated operational brief before close of business."
         }
     ],
     "history": [
@@ -9201,7 +9201,47 @@
             "desc": "Observers on the ground have reportedly concluded their initial fact-finding mission, and diplomatic channels suggest a preliminary compliance update could be published before nightfall.",
             "result": "LOST",
             "settled_at": "2026-12-23"
+        },
+        {
+            "id": "20261223120001",
+            "title": "Will the UK Treasury issue a statement regarding energy price cap adjustments before the end of the day?",
+            "payout": 2.11,
+            "desc": "With consumer energy advocacy groups demanding immediate intervention ahead of the late-winter freeze, Whitehall sources suggest a Treasury briefing may address the cap before close of business.",
+            "result": "LOST",
+            "settled_at": "2026-12-24"
+        },
+        {
+            "id": "20261223120002",
+            "title": "Will the Scottish First Minister announce an emergency allocation for rural transport links before midnight?",
+            "payout": 2.37,
+            "desc": "Following widespread disruption across Highland road and rail networks from recent storms, local councils have escalated calls for immediate emergency funding from Holyrood today.",
+            "result": "LOST",
+            "settled_at": "2026-12-24"
+        },
+        {
+            "id": "20261223120003",
+            "title": "Will Network Rail publish an unbudgeted emergency repair schedule for Southern rail lines today?",
+            "payout": 2.53,
+            "desc": "Commuter unions and regional MPs have demanded an urgent action plan following consecutive days of major signaling failures affecting key commuter corridors into London.",
+            "result": "LOST",
+            "settled_at": "2026-12-24"
+        },
+        {
+            "id": "20261223120004",
+            "title": "Will the UN Security Council hold an emergency closed-door session on maritime logistics security before the close of business?",
+            "payout": 1.95,
+            "desc": "Rising tensions and fresh disruptions along critical international shipping lanes have prompted several member states to request an immediate confidential consultation at UN headquarters.",
+            "result": "LOST",
+            "settled_at": "2026-12-24"
+        },
+        {
+            "id": "20261223120005",
+            "title": "Will international mediators release an updated framework proposal for the ongoing diplomatic talks before nightfall?",
+            "payout": 2.85,
+            "desc": "Negotiators meeting behind closed doors in Geneva have reportedly made incremental progress, raising expectations that a consolidated draft document could be made public today.",
+            "result": "LOST",
+            "settled_at": "2026-12-24"
         }
     ],
-    "last_update": "2026-12-23 04:11"
+    "last_update": "2026-12-24 04:18"
 }
