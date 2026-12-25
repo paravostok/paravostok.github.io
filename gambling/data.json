@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261224080001",
-            "title": "Will the UK Prime Minister issue a formal Christmas Eve address regarding NHS winter pressures before 5 PM?",
-            "payout": 2.11,
-            "desc": "With emergency departments reporting exceptionally high demand and acute bed shortages heading into Christmas Day, Downing Street insiders suggest a direct message from the PM may be released to reassure the public."
+            "id": "20261225080001",
+            "title": "Will the UK Prime Minister use their Christmas Day broadcast to announce an emergency review into NHS winter staffing levels?",
+            "payout": 2.28,
+            "desc": "With emergency departments facing unprecedented festive-period pressures, political commentators speculate whether the traditional Christmas Day message will pivot toward an urgent policy intervention."
         },
         {
-            "id": "20261224080002",
-            "title": "Will the Scottish First Minister announce an emergency support package for festive hospitality businesses before midnight?",
-            "payout": 2.53,
-            "desc": "Following widespread industry complaints over last-minute cancellations and severe weather impacting late-December footfall, trade bodies have ramped up pressure on Bute House for immediate fiscal relief today."
-        },
-        {
-            "id": "20261224080003",
-            "title": "Will Network Rail declare a temporary nationwide speed restriction or emergency timetable adjustment ahead of Christmas Day travel surges?",
+            "id": "20261225080002",
+            "title": "Will the Scottish First Minister issue a statement addressing severe winter storm damages affecting transport links across the Highlands today?",
             "payout": 1.9,
-            "desc": "With severe weather warnings covering multiple major trunk routes and lingering signal faults, transport officials are weighing up whether to enforce emergency safety caps before peak holiday travel concludes."
+            "desc": "Following heavy overnight gales and snow across northern Scotland, rural communities and transport operators are calling for immediate Scottish Government intervention and emergency funding."
         },
         {
-            "id": "20261224080004",
-            "title": "Will the UN Secretary-General issue an urgent Christmas Eve appeal for a temporary holiday ceasefire in active conflict zones before the end of the day?",
-            "payout": 1.78,
-            "desc": "Diplomatic circles indicate that a high-level humanitarian statement calling for a holiday truce in ongoing international flashpoints is being prepared for immediate release."
+            "id": "20261225080003",
+            "title": "Will Network Rail declare all emergency speed restrictions lifted on major intercity routes before midnight?",
+            "payout": 2.53,
+            "desc": "As engineering teams work through Christmas Day to clear backlog delays and storm debris, rail authorities face intense pressure to restore normal timetables ahead of the post-holiday travel rush."
         },
         {
-            "id": "20261224080005",
-            "title": "Will international monitors release an emergency safety assessment on maritime traffic through the Bab el-Mandeb strait today?",
+            "id": "20261225080004",
+            "title": "Will the UN Security Council call an emergency virtual session today to address escalating border skirmishes?",
+            "payout": 2.11,
+            "desc": "Diplomatic sources report behind-the-scenes scramble among member states following sudden military escalations overnight, raising the possibility of a rare Christmas Day emergency meeting."
+        },
+        {
+            "id": "20261225080005",
+            "title": "Will international mediators announce a breakthrough in humanitarian aid corridors before the end of the day?",
             "payout": 2.37,
-            "desc": "Following unconfirmed reports of security incidents near the southern Red Sea shipping corridor, naval coalition partners are under pressure to provide an updated operational brief before close of business."
+            "desc": "Persistent back-channel negotiations involving regional stakeholders have reportedly yielded tentative progress on unblocking critical supply routes into active conflict zones."
         }
     ],
     "history": [
@@ -9241,7 +9241,47 @@
             "desc": "Negotiators meeting behind closed doors in Geneva have reportedly made incremental progress, raising expectations that a consolidated draft document could be made public today.",
             "result": "LOST",
             "settled_at": "2026-12-24"
+        },
+        {
+            "id": "20261224080001",
+            "title": "Will the UK Prime Minister issue a formal Christmas Eve address regarding NHS winter pressures before 5 PM?",
+            "payout": 2.11,
+            "desc": "With emergency departments reporting exceptionally high demand and acute bed shortages heading into Christmas Day, Downing Street insiders suggest a direct message from the PM may be released to reassure the public.",
+            "result": "LOST",
+            "settled_at": "2026-12-25"
+        },
+        {
+            "id": "20261224080002",
+            "title": "Will the Scottish First Minister announce an emergency support package for festive hospitality businesses before midnight?",
+            "payout": 2.53,
+            "desc": "Following widespread industry complaints over last-minute cancellations and severe weather impacting late-December footfall, trade bodies have ramped up pressure on Bute House for immediate fiscal relief today.",
+            "result": "LOST",
+            "settled_at": "2026-12-25"
+        },
+        {
+            "id": "20261224080003",
+            "title": "Will Network Rail declare a temporary nationwide speed restriction or emergency timetable adjustment ahead of Christmas Day travel surges?",
+            "payout": 1.9,
+            "desc": "With severe weather warnings covering multiple major trunk routes and lingering signal faults, transport officials are weighing up whether to enforce emergency safety caps before peak holiday travel concludes.",
+            "result": "LOST",
+            "settled_at": "2026-12-25"
+        },
+        {
+            "id": "20261224080004",
+            "title": "Will the UN Secretary-General issue an urgent Christmas Eve appeal for a temporary holiday ceasefire in active conflict zones before the end of the day?",
+            "payout": 1.78,
+            "desc": "Diplomatic circles indicate that a high-level humanitarian statement calling for a holiday truce in ongoing international flashpoints is being prepared for immediate release.",
+            "result": "WON",
+            "settled_at": "2026-12-25"
+        },
+        {
+            "id": "20261224080005",
+            "title": "Will international monitors release an emergency safety assessment on maritime traffic through the Bab el-Mandeb strait today?",
+            "payout": 2.37,
+            "desc": "Following unconfirmed reports of security incidents near the southern Red Sea shipping corridor, naval coalition partners are under pressure to provide an updated operational brief before close of business.",
+            "result": "LOST",
+            "settled_at": "2026-12-25"
         }
     ],
-    "last_update": "2026-12-24 04:18"
+    "last_update": "2026-12-25 03:58"
 }
