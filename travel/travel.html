@@ -1,92 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>travel • paravostok</title>
-  <link rel="icon" href="assets/favicon.jpg" type="image/jpg" />
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;500;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="../assets/favicon.jpg" type="image/jpg">
+  <link rel="stylesheet" href="../style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;500;700&display=swap" rel="stylesheet">
   <style>
-    .map-section { margin: 40px 0; border-radius: 8px; overflow: hidden; border: 2px solid #eee; }
-    
-    .transport-nav { 
-      display: grid; 
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
-      gap: 15px; 
-      margin: 30px 0; 
-    }
-
-    .nav-card {
-      padding: 20px;
-      background: #f9f9f9;
-      border: 1px solid #eee;
-      text-align: center;
-      text-decoration: none;
-      color: #333;
-      font-weight: 700;
-      transition: 0.2s;
-    }
-
-    .nav-card:hover { background: #e74c3c; color: white; border-color: #e74c3c; }
-
-    .route-section { margin-top: 50px; padding: 20px; background: #fff; border-left: 4px solid #e74c3c; }
+    .page { max-width: 720px; margin: 0 auto; padding: 0 20px 60px; line-height: 1.65; }
+    .page a { color: #c0392b; text-underline-offset: 3px; }
+    .page h2 { font-family: Georgia, serif; font-size: 1.6rem; margin: 56px 0 12px; padding-top: 20px; border-top: 1px solid #ddd; }
+    .page h3 { font-size: 1rem; margin: 24px 0 4px; }
+    .top { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 16px 0 32px; }
+    .brief { font-family: Georgia, serif; font-size: 1.3rem; }
+    summary { cursor: pointer; font-weight: 700; color: #c0392b; }
+    .key { list-style: none; padding: 0; font-size: .9rem; }
+    .key span { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; }
+    iframe { width: 100%; height: 480px; border: 1px solid #ddd; }
   </style>
 </head>
 <body>
-
   <header class="site-header">
     <div class="wrapper">
       <h1 class="site-title">paravostok</h1>
-      <p class="site-subtitle">travel hub</p>
+      <p class="site-subtitle">travel</p>
     </div>
   </header>
-
-<main class="wrapper">
-  <section class="map-section">
-    <div class="map-legend" style="margin-bottom: 20px; font-size: 0.9em; line-height: 1.6;">
-      <p><strong>accommodation key (ages 16-17) - as of april 2026:</strong></p>
-      <ul style="list-style: none; padding-left: 0;">
-        <li><span style="color: #00008B;">●</span> <strong>dark blue:</strong> no consent forms, private & shared rooms, 16+, only photo id required.</li>
-        <li><span style="color: #ADD8E6;">●</span> <strong>light blue:</strong> same as dark blue with minor variations.</li>
-        <li><span style="color: #FFD700;">●</span> <strong>yellow:</strong> parental consent, and id required.</li>
-        <li><span style="color: #FF0000;">●</span> <strong>red:</strong> parental consent, id, and a physical copy of parent's id.</li>
-        <li><span style="color: #8B0000;">●</span> <strong>dark red:</strong> private accommodation only, must book in advance, parental consent, and id, as well as physical copy of parent's id.</li>
-      </ul>
-    </div>
-
-    <iframe 
-      width="100%" 
-      height="500px" 
-      frameborder="0" 
-      src="https://umap.openstreetmap.de/en/map/under-18-accommodation-list_133836?scaleControl=false&miniMap=false&scrollWheelZoom=false&zoomControl=true&allowEdit=false&moreControl=true&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=none&captionBar=false#6/56.139429/-4.130859">
-    </iframe>
-  </section>
-</main>
-
-    <p class="map-description">whilst this map isn't perfect, it does show visually where you could stay as a 16 or 17 year old, in short, if you want to stay in scotland you're set, anywhere else? not so easy.</p>
-</section>
-    
-    <h2 class="block-title">transport modes</h2>
-    <nav class="transport-nav">
-      <a href="bus.html" class="nav-card">Bus</a>
-      <a href="coach.html" class="nav-card">Coach</a>
-      <a href="train.html" class="nav-card">Train</a>
-      <a href="plane.html" class="nav-card">Plane</a>
-      <a href="ferry.html" class="nav-card">Ferry</a>
+  <main class="page">
+    <nav class="top">
+      <a href="../index.html">home</a>
+      <a href="#brief">weekly brief</a>
+      <a href="#routes">recommended routes</a>
+      <a href="#map">under-18 map</a>
+      <a href="#trips">trips taken</a>
     </nav>
 
-<section class="route-section">
-  <h2 class="block-title">recommended routes</h2>
-  <a href="ideas.html" style="text-decoration: none;">
-    <p class="block-caption">click here for my recommended routes and trip itineraries →</p>
-  </a>
-</section>
+    <section id="brief">
+      <h2>weekly brief</h2>
+      <p>practice travel briefs to random destinations.</p>
+      <p class="brief"><a href="week1.html">Stirling to Kotor</a></p>
+    </section>
 
-    <section class="block-section" style="margin-top: 50px;">
-        <a href="../index.html" class="read-more">← back to home</a>
+    <section id="routes">
+      <h2>recommended routes</h2>
+      <h3>the skye loop</h3>
+      <p>a 3 day, 2 night trip to portree and inverness, designed for under-18/under-22 travel without a car.</p>
+      <details>
+        <summary>full itinerary</summary>
+
+        <h4>day 1: the trip north</h4>
+        <p>leave from edinburgh. take the citylink M90 or the ember E9 directly to inverness. for a more scenic route, go via aberdeen. once in inverness, explore the castle, the ness islands walk, or the victorian market. inverness is fine but honestly, it’s mostly the journey itself and its location as a launching point onwards that make it ideal.</p>
+
+        <h4>day 2: from inverness through kyle to skye</h4>
+        <p>take the first citylink service 917 from inverness bus station to portree. i would recommend booking your ticket for £1 even with an NEC to secure a seat, as it can get busy during summer and you don’t want to end up stranded. grab a treat at mackenzie’s bakery in somerled square.</p>
+        <p>catch the local 57A bus to the old man of storr. walk the 6.8 miles back to portree via bearreraig bay and bride’s veil falls. dinner: <em>pizza in the skye</em> (pre-order your pizza or they may not have enough ingredients! i’d also recommend the garlic bread as it is basically a full extra pizza for £3!)</p>
+
+        <h4>day 3: the journey south</h4>
+        <p>morning walk around the scorrybreac circuit. catch the return 915 to glasgow (book seats ahead!). the bus stops for 40 minutes or so in fort william for a leg-stretch/morrisons run before heading south to buchanan bus station. queen street and central stations are not far away, and the bus station itself has options to take you home.</p>
+      </details>
+    </section>
+
+    <section id="map">
+      <h2>under-18 accommodation map</h2>
+      <p>this map isn’t perfect, but it shows where you could stay at 16 or 17. in short, if you want to stay in scotland you’re set. anywhere else? not so easy.</p>
+      <ul class="key">
+        <li><span style="background:#00008B"></span>dark blue: no consent forms, private and shared rooms, 16+, only photo id required</li>
+        <li><span style="background:#ADD8E6"></span>light blue: same as dark blue with minor variations</li>
+        <li><span style="background:#FFD700"></span>yellow: parental consent and id required</li>
+        <li><span style="background:#FF0000"></span>red: parental consent, id, and a physical copy of parent’s id</li>
+        <li><span style="background:#8B0000"></span>dark red: private accommodation only, book in advance, parental consent, id, and a physical copy of parent’s id</li>
+      </ul>
+      <iframe title="map of under-18 accommodation" src="https://umap.openstreetmap.de/en/map/under-18-accommodation-list_133836"></iframe>
+      <p><a href="https://umap.openstreetmap.de/en/map/under-18-accommodation-list_133836">open the full map</a> (checked april 2026)</p>
+    </section>
+
+    <section id="trips">
+      <h2>trips taken</h2>
+      <h3>the skye loop</h3>
+      <p>3 days, 2 nights: edinburgh, inverness, skye and back via fort william. <a href="#routes">see the route</a></p>
+      <!-- copy the two lines above for each trip you've taken -->
     </section>
   </main>
-
 </body>
 </html>
