@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261226080001",
-            "title": "Will the UK Treasury announce an emergency meeting with high street banks today to address post-Christmas retail spending slumps?",
-            "payout": 2.11,
-            "desc": "Amid mounting pressure from retail sector leaders over sluggish Boxing Day footfall and soaring operational costs, economic analysts speculate whether the Chancellor will step in with immediate advisory support."
-        },
-        {
-            "id": "20261226080002",
-            "title": "Will the Scottish Government issue an emergency directive today to deploy additional snowploughs and gritters to stranded Highland routes?",
-            "payout": 1.9,
-            "desc": "Following persistent freezing rain and overnight blizzards affecting northern Scotland, local councils are reportedly pushing Holyrood for direct intervention and logistical support."
-        },
-        {
-            "id": "20261226080003",
-            "title": "Will Network Rail impose further speed restrictions across the East Coast Main Line before the end of the day?",
+            "id": "20261227090001",
+            "title": "Will the UK Chancellor make an unscheduled statement regarding year-end inflation figures before the close of business today?",
             "payout": 2.37,
-            "desc": "With lingering high-wind warnings and saturated trackbeds causing signaling faults across northern England and Scotland, engineering teams are considering preemptive speed caps for the evening commute."
+            "desc": "Rumors are circulating among financial correspondents in Westminster that unexpected late-December market data may prompt the Treasury to address economic indicators earlier than scheduled."
         },
         {
-            "id": "20261226080004",
-            "title": "Will the UN Secretary-General release an urgent public statement today regarding stalled diplomatic talks in eastern Europe?",
+            "id": "20261227090002",
+            "title": "Will First Minister John Swinney announce a review of winter transport resilience funds for Scottish local authorities today?",
+            "payout": 2.11,
+            "desc": "Following lingering disruptions across northern transport networks, opposition leaders at Holyrood are intensifying pressure on the Scottish Government to reassess its winter maintenance budgets before the New Year."
+        },
+        {
+            "id": "20261227090003",
+            "title": "Will National Highways issue a severe weather 'amber alert' for major English motorways ahead of the weekend commute?",
+            "payout": 1.9,
+            "desc": "Meteorologists have flagged a developing front of heavy rain and sudden temperature drops, prompting speculation that transport authorities will preemptively warn drivers across the Midlands and North."
+        },
+        {
+            "id": "20261227090004",
+            "title": "Will the UN Security Council schedule an emergency closed-door consultation regarding the ongoing crisis in the Middle East before midnight?",
             "payout": 2.53,
-            "desc": "Diplomatic insiders suggest that ongoing friction at the negotiating table may prompt the UN leadership to make a direct appeal to member states before the close of business."
+            "desc": "Diplomatic sources at the UN headquarters indicate that escalating regional tensions may force member states to convene an urgent session before the weekend."
         },
         {
-            "id": "20261226080005",
-            "title": "Will international humanitarian agencies confirm a breakthrough on cross-border aid delivery routes before midnight?",
+            "id": "20261227090005",
+            "title": "Will international mediators release a joint statement confirming a temporary holiday ceasefire agreement in Eastern Europe today?",
             "payout": 2.28,
-            "desc": "Persistent back-channel negotiations involving regional stakeholders and UN coordinators have reportedly yielded tentative progress on unblocking critical supply lines into active conflict zones."
+            "desc": "Back-channel talks facilitated by neutral European states have reportedly reached a critical juncture, with officials hinting that a breakthrough announcement could come before the end of the day."
         }
     ],
     "history": [
@@ -9321,7 +9321,47 @@
             "desc": "Persistent back-channel negotiations involving regional stakeholders have reportedly yielded tentative progress on unblocking critical supply routes into active conflict zones.",
             "result": "LOST",
             "settled_at": "2026-12-26"
+        },
+        {
+            "id": "20261226080001",
+            "title": "Will the UK Treasury announce an emergency meeting with high street banks today to address post-Christmas retail spending slumps?",
+            "payout": 2.11,
+            "desc": "Amid mounting pressure from retail sector leaders over sluggish Boxing Day footfall and soaring operational costs, economic analysts speculate whether the Chancellor will step in with immediate advisory support.",
+            "result": "LOST",
+            "settled_at": "2026-12-27"
+        },
+        {
+            "id": "20261226080002",
+            "title": "Will the Scottish Government issue an emergency directive today to deploy additional snowploughs and gritters to stranded Highland routes?",
+            "payout": 1.9,
+            "desc": "Following persistent freezing rain and overnight blizzards affecting northern Scotland, local councils are reportedly pushing Holyrood for direct intervention and logistical support.",
+            "result": "LOST",
+            "settled_at": "2026-12-27"
+        },
+        {
+            "id": "20261226080003",
+            "title": "Will Network Rail impose further speed restrictions across the East Coast Main Line before the end of the day?",
+            "payout": 2.37,
+            "desc": "With lingering high-wind warnings and saturated trackbeds causing signaling faults across northern England and Scotland, engineering teams are considering preemptive speed caps for the evening commute.",
+            "result": "LOST",
+            "settled_at": "2026-12-27"
+        },
+        {
+            "id": "20261226080004",
+            "title": "Will the UN Secretary-General release an urgent public statement today regarding stalled diplomatic talks in eastern Europe?",
+            "payout": 2.53,
+            "desc": "Diplomatic insiders suggest that ongoing friction at the negotiating table may prompt the UN leadership to make a direct appeal to member states before the close of business.",
+            "result": "LOST",
+            "settled_at": "2026-12-27"
+        },
+        {
+            "id": "20261226080005",
+            "title": "Will international humanitarian agencies confirm a breakthrough on cross-border aid delivery routes before midnight?",
+            "payout": 2.28,
+            "desc": "Persistent back-channel negotiations involving regional stakeholders and UN coordinators have reportedly yielded tentative progress on unblocking critical supply lines into active conflict zones.",
+            "result": "LOST",
+            "settled_at": "2026-12-27"
         }
     ],
-    "last_update": "2026-12-26 03:57"
+    "last_update": "2026-12-27 03:39"
 }
