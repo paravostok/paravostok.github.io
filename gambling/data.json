@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261228090001",
-            "title": "Will the UK Chancellor make an emergency statement regarding post-Christmas retail sector performance before the close of business today?",
-            "payout": 2.37,
-            "desc": "Industry insiders suggest that weaker-than-expected high street footfall following Christmas may prompt the Treasury to comment on consumer spending figures earlier than initially planned."
-        },
-        {
-            "id": "20261228090002",
-            "title": "Will First Minister John Swinney announce an emergency funding package for Scottish councils following recent severe weather damage today?",
+            "id": "20261229090001",
+            "title": "Will the UK Treasury announce an emergency review of business rates for the hospitality sector before the close of business today?",
             "payout": 2.11,
-            "desc": "Local authorities across Scotland are pushing Holyrood for immediate fiscal relief to repair infrastructure damaged by recent late-December storms before the New Year."
+            "desc": "With hospitality trade bodies voicing deep concern over post-Christmas trading figures, speculation mounts that the Chancellor may bow to pressure and signal a targeted business rates review."
         },
         {
-            "id": "20261228090003",
-            "title": "Will Network Rail issue a nationwide 'Do Not Travel' advisory ahead of predicted New Year engineering overruns today?",
+            "id": "20261229090002",
+            "title": "Will First Minister John Swinney confirm an unscheduled statement to Holyrood regarding winter NHS pressures today?",
+            "payout": 2.37,
+            "desc": "As accident and emergency departments report severe post-holiday congestion, opposition parties are demanding immediate parliamentary scrutiny from the Scottish Government."
+        },
+        {
+            "id": "20261229090003",
+            "title": "Will Network Rail impose emergency speed restrictions on key West Coast Main Line routes due to adverse weather warnings today?",
             "payout": 1.9,
-            "desc": "Preparations for major track maintenance have hit logistical snags, raising concerns that rail operators may have to issue severe service warnings ahead of schedule."
+            "desc": "Meteorologists have issued severe wind and rain warnings across northern Britain, raising the probability that track operators will proactively limit train speeds to ensure safety."
         },
         {
-            "id": "20261228090004",
-            "title": "Will the UN Security Council schedule an emergency session regarding maritime security escalations in the Red Sea before midnight?",
+            "id": "20261229090004",
+            "title": "Will the G7 issue a joint emergency declaration concerning escalating cyber-attacks on critical European infrastructure today?",
             "payout": 2.53,
-            "desc": "Recent disruptions to international shipping lanes have sparked urgent diplomatic consultations among Western and regional powers at UN headquarters."
+            "desc": "Intelligence agencies have reportedly intercepted chatter indicating coordinated digital threats against power grids, prompting calls for a unified Western diplomatic response."
         },
         {
-            "id": "20261228090005",
-            "title": "Will international diplomatic envoys release a joint communique concerning resumed peace talks in Eastern Europe today?",
+            "id": "20261229090005",
+            "title": "Will international mediators schedule an emergency ceasefire conference for Eastern European conflict zones before midnight today?",
             "payout": 2.28,
-            "desc": "Back-channel negotiations mediated by neutral European capitals have reportedly reached a sensitive milestone, fueling speculation of an end-of-year status update."
+            "desc": "Fresh diplomatic momentum and behind-the-scenes pressure from neutral European intermediaries have raised hopes for a hastily arranged summit to address frontline standoffs."
         }
     ],
     "history": [
@@ -9401,7 +9401,47 @@
             "desc": "Back-channel talks facilitated by neutral European states have reportedly reached a critical juncture, with officials hinting that a breakthrough announcement could come before the end of the day.",
             "result": "LOST",
             "settled_at": "2026-12-28"
+        },
+        {
+            "id": "20261228090001",
+            "title": "Will the UK Chancellor make an emergency statement regarding post-Christmas retail sector performance before the close of business today?",
+            "payout": 2.37,
+            "desc": "Industry insiders suggest that weaker-than-expected high street footfall following Christmas may prompt the Treasury to comment on consumer spending figures earlier than initially planned.",
+            "result": "LOST",
+            "settled_at": "2026-12-29"
+        },
+        {
+            "id": "20261228090002",
+            "title": "Will First Minister John Swinney announce an emergency funding package for Scottish councils following recent severe weather damage today?",
+            "payout": 2.11,
+            "desc": "Local authorities across Scotland are pushing Holyrood for immediate fiscal relief to repair infrastructure damaged by recent late-December storms before the New Year.",
+            "result": "LOST",
+            "settled_at": "2026-12-29"
+        },
+        {
+            "id": "20261228090003",
+            "title": "Will Network Rail issue a nationwide 'Do Not Travel' advisory ahead of predicted New Year engineering overruns today?",
+            "payout": 1.9,
+            "desc": "Preparations for major track maintenance have hit logistical snags, raising concerns that rail operators may have to issue severe service warnings ahead of schedule.",
+            "result": "LOST",
+            "settled_at": "2026-12-29"
+        },
+        {
+            "id": "20261228090004",
+            "title": "Will the UN Security Council schedule an emergency session regarding maritime security escalations in the Red Sea before midnight?",
+            "payout": 2.53,
+            "desc": "Recent disruptions to international shipping lanes have sparked urgent diplomatic consultations among Western and regional powers at UN headquarters.",
+            "result": "LOST",
+            "settled_at": "2026-12-29"
+        },
+        {
+            "id": "20261228090005",
+            "title": "Will international diplomatic envoys release a joint communique concerning resumed peace talks in Eastern Europe today?",
+            "payout": 2.28,
+            "desc": "Back-channel negotiations mediated by neutral European capitals have reportedly reached a sensitive milestone, fueling speculation of an end-of-year status update.",
+            "result": "LOST",
+            "settled_at": "2026-12-29"
         }
     ],
-    "last_update": "2026-12-28 04:00"
+    "last_update": "2026-12-29 05:24"
 }
