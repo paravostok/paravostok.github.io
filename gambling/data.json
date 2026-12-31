@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20261230090001",
-            "title": "Will the UK Treasury announce an emergency consultation on winter energy bill support for vulnerable households before the close of business today?",
+            "id": "20261231090001",
+            "title": "Will the UK Treasury announce an emergency New Year review of business rates for the hospitality sector before the close of business today?",
             "payout": 2.11,
-            "desc": "With a cold snap gripping the country and consumer groups ramping up pressure over rising utility debts, speculation is mounting that Downing Street may greenlight targeted relief measures today."
+            "desc": "With pubs and restaurants facing severe winter cost pressures and falling footfall over the festive period, industry leaders are lobbying Downing Street for immediate targeted tax relief before the new tax year approaches."
         },
         {
-            "id": "20261230090002",
-            "title": "Will First Minister John Swinney make an emergency ministerial statement on Scottish teacher pay negotiations before Holyrood recesses today?",
+            "id": "20261231090002",
+            "title": "Will First Minister John Swinney make an emergency statement on NHS winter bed capacity pressures before Holyrood closes for Hogmanay?",
             "payout": 2.37,
-            "desc": "Following unconfirmed reports of stalled talks with educational unions ahead of the new term, opposition MSPs are pushing for immediate transparency from the Scottish Government."
+            "desc": "Amid mounting accident and emergency wait-time statistics and severe staff shortages across Scottish health boards, opposition parties are demanding immediate ministerial accountability today."
         },
         {
-            "id": "20261230090003",
-            "title": "Will Network Rail issue a nationwide 'Do Not Travel' advisory for major commuter routes ahead of incoming New Year storms today?",
+            "id": "20261231090003",
+            "title": "Will Transport Scotland and Network Rail jointly announce a major infrastructure upgrade package for the East Coast Main Line before the end of the day?",
             "payout": 1.9,
-            "desc": "Meteorologists have issued red weather warnings for gale-force winds and torrential rain across the UK, raising the likelihood that rail operators will proactively suspend services to prevent stranded trains."
+            "desc": "Leaked transport documents suggest a multi-million-pound funding allocation for resilience upgrades could be fast-tracked and signed off before the New Year celebrations begin."
         },
         {
-            "id": "20261230090004",
-            "title": "Will the UN Security Council schedule an emergency session regarding maritime security in the Red Sea before midnight today?",
+            "id": "20261231090004",
+            "title": "Will the UN General Assembly schedule an emergency procedural vote on humanitarian aid corridors before midnight today?",
             "payout": 2.53,
-            "desc": "Fresh commercial shipping disruptions and unconfirmed reports of regional escalations have prompted Western diplomats to call for an urgent multinational security briefing at the UN."
+            "desc": "Diplomatic friction in ongoing international disputes has prompted a coalition of nations to push for a rapid year-end resolution regarding unhindered access for emergency supplies."
         },
         {
-            "id": "20261230090005",
-            "title": "Will international mediators release a joint text outlining a renewed framework for Middle Eastern diplomatic talks before the end of the day?",
+            "id": "20261231090005",
+            "title": "Will international monitors release a formal year-end assessment report on the fragile ceasefire agreement in Eastern Europe before the close of the day?",
             "payout": 2.28,
-            "desc": "Behind-the-scenes shuttle diplomacy led by regional intermediaries has reportedly made tentative progress, raising hopes for a formal joint communique before the New Year."
+            "desc": "With monitoring missions compiling data on cross-border incidents throughout December, international observers are widely expected to publish their definitive annual compliance update today."
         }
     ],
     "history": [
@@ -9481,7 +9481,47 @@
             "desc": "Fresh diplomatic momentum and behind-the-scenes pressure from neutral European intermediaries have raised hopes for a hastily arranged summit to address frontline standoffs.",
             "result": "LOST",
             "settled_at": "2026-12-30"
+        },
+        {
+            "id": "20261230090001",
+            "title": "Will the UK Treasury announce an emergency consultation on winter energy bill support for vulnerable households before the close of business today?",
+            "payout": 2.11,
+            "desc": "With a cold snap gripping the country and consumer groups ramping up pressure over rising utility debts, speculation is mounting that Downing Street may greenlight targeted relief measures today.",
+            "result": "LOST",
+            "settled_at": "2026-12-31"
+        },
+        {
+            "id": "20261230090002",
+            "title": "Will First Minister John Swinney make an emergency ministerial statement on Scottish teacher pay negotiations before Holyrood recesses today?",
+            "payout": 2.37,
+            "desc": "Following unconfirmed reports of stalled talks with educational unions ahead of the new term, opposition MSPs are pushing for immediate transparency from the Scottish Government.",
+            "result": "LOST",
+            "settled_at": "2026-12-31"
+        },
+        {
+            "id": "20261230090003",
+            "title": "Will Network Rail issue a nationwide 'Do Not Travel' advisory for major commuter routes ahead of incoming New Year storms today?",
+            "payout": 1.9,
+            "desc": "Meteorologists have issued red weather warnings for gale-force winds and torrential rain across the UK, raising the likelihood that rail operators will proactively suspend services to prevent stranded trains.",
+            "result": "LOST",
+            "settled_at": "2026-12-31"
+        },
+        {
+            "id": "20261230090004",
+            "title": "Will the UN Security Council schedule an emergency session regarding maritime security in the Red Sea before midnight today?",
+            "payout": 2.53,
+            "desc": "Fresh commercial shipping disruptions and unconfirmed reports of regional escalations have prompted Western diplomats to call for an urgent multinational security briefing at the UN.",
+            "result": "LOST",
+            "settled_at": "2026-12-31"
+        },
+        {
+            "id": "20261230090005",
+            "title": "Will international mediators release a joint text outlining a renewed framework for Middle Eastern diplomatic talks before the end of the day?",
+            "payout": 2.28,
+            "desc": "Behind-the-scenes shuttle diplomacy led by regional intermediaries has reportedly made tentative progress, raising hopes for a formal joint communique before the New Year.",
+            "result": "LOST",
+            "settled_at": "2026-12-31"
         }
     ],
-    "last_update": "2026-12-30 04:19"
+    "last_update": "2026-12-31 04:30"
 }
