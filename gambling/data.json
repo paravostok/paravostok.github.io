@@ -1,34 +1,34 @@
 {
     "current_events": [
         {
-            "id": "20270101090001",
-            "title": "Will Downing Street announce a reshuffle of junior ministerial posts before the close of business today?",
+            "id": "20270102090001",
+            "title": "Will Downing Street release an emergency response to the overnight rail fare price hike backlash before the close of business today?",
             "payout": 2.11,
-            "desc": "Political analysts are speculating that New Year's Day could see structural adjustments to government departments as Prime Minister looks to reset policy agendas ahead of Parliament's return next week."
+            "desc": "Following the implementation of annual rail fare increases coming into effect this week, commuter groups and opposition MPs are demanding an immediate intervention from the transport secretary."
         },
         {
-            "id": "20270101090002",
-            "title": "Will First Minister John Swinney announce a revised public sector pay framework in a New Year media briefing today?",
-            "payout": 2.37,
-            "desc": "With ongoing union negotiations regarding public transport and healthcare wages stretching into the new year, rumors persist that Holyrood will table a new consolidated offer today to avoid widespread strikes."
-        },
-        {
-            "id": "20270101090003",
-            "title": "Will Transport for London and the Mayor's Office announce an emergency review of underground fare caps before midnight tonight?",
+            "id": "20270102090002",
+            "title": "Will First Minister John Swinney face calls for an unscheduled statement regarding NHS winter bed capacity pressures before midnight?",
             "payout": 1.9,
-            "desc": "Following unexpected budgetary shortfalls and pressure from commuter groups, transport insiders suggest an urgent policy statement regarding upcoming fare adjustments could drop on the first day of the year."
+            "desc": "Severe winter weather and rising seasonal illness rates have pushed several Scottish health boards to emergency alert levels, prompting rumors of a swift ministerial response."
         },
         {
-            "id": "20270101090004",
-            "title": "Will the UN Security Council schedule an emergency session for today to address escalating tensions in the Middle East?",
+            "id": "20270102090003",
+            "title": "Will the Department for Transport confirm a revised opening schedule for the final phase of the Elizabeth Line before the end of the day?",
+            "payout": 2.37,
+            "desc": "Transport insiders suggest that ongoing signaling integration tests could prompt a long-awaited final launch window announcement from TfL and the DfT today."
+        },
+        {
+            "id": "20270102090004",
+            "title": "Will the UN General Assembly schedule an emergency session for today to debate new humanitarian corridors in eastern Europe?",
             "payout": 2.53,
-            "desc": "Unfolding security developments overnight have prompted diplomatic missions in New York to push for an unscheduled public holiday briefing to draft a joint resolution."
+            "desc": "Diplomatic pressure has been mounting overnight following a deterioration of access routes, with several member states pushing for immediate General Assembly action."
         },
         {
-            "id": "20270101090005",
-            "title": "Will international mediators release an updated roadmap for peace talks in the Horn of Africa before the end of the day?",
+            "id": "20270102090005",
+            "title": "Will international envoys broker a temporary ceasefire agreement in the ongoing North African regional standoff before midnight?",
             "payout": 2.28,
-            "desc": "Diplomatic sources indicate that months of back-channel negotiations are set to culminate in a formal joint communique published by international observers on January 1st."
+            "desc": "Backed-channel negotiations mediated by regional observers have reportedly reached a critical juncture, with a breakthrough expected to be formally announced before the end of the day."
         }
     ],
     "history": [
@@ -9561,7 +9561,47 @@
             "desc": "With monitoring missions compiling data on cross-border incidents throughout December, international observers are widely expected to publish their definitive annual compliance update today.",
             "result": "LOST",
             "settled_at": "2027-01-01"
+        },
+        {
+            "id": "20270101090001",
+            "title": "Will Downing Street announce a reshuffle of junior ministerial posts before the close of business today?",
+            "payout": 2.11,
+            "desc": "Political analysts are speculating that New Year's Day could see structural adjustments to government departments as Prime Minister looks to reset policy agendas ahead of Parliament's return next week.",
+            "result": "LOST",
+            "settled_at": "2027-01-02"
+        },
+        {
+            "id": "20270101090002",
+            "title": "Will First Minister John Swinney announce a revised public sector pay framework in a New Year media briefing today?",
+            "payout": 2.37,
+            "desc": "With ongoing union negotiations regarding public transport and healthcare wages stretching into the new year, rumors persist that Holyrood will table a new consolidated offer today to avoid widespread strikes.",
+            "result": "LOST",
+            "settled_at": "2027-01-02"
+        },
+        {
+            "id": "20270101090003",
+            "title": "Will Transport for London and the Mayor's Office announce an emergency review of underground fare caps before midnight tonight?",
+            "payout": 1.9,
+            "desc": "Following unexpected budgetary shortfalls and pressure from commuter groups, transport insiders suggest an urgent policy statement regarding upcoming fare adjustments could drop on the first day of the year.",
+            "result": "LOST",
+            "settled_at": "2027-01-02"
+        },
+        {
+            "id": "20270101090004",
+            "title": "Will the UN Security Council schedule an emergency session for today to address escalating tensions in the Middle East?",
+            "payout": 2.53,
+            "desc": "Unfolding security developments overnight have prompted diplomatic missions in New York to push for an unscheduled public holiday briefing to draft a joint resolution.",
+            "result": "LOST",
+            "settled_at": "2027-01-02"
+        },
+        {
+            "id": "20270101090005",
+            "title": "Will international mediators release an updated roadmap for peace talks in the Horn of Africa before the end of the day?",
+            "payout": 2.28,
+            "desc": "Diplomatic sources indicate that months of back-channel negotiations are set to culminate in a formal joint communique published by international observers on January 1st.",
+            "result": "LOST",
+            "settled_at": "2027-01-02"
         }
     ],
-    "last_update": "2027-01-01 04:46"
+    "last_update": "2027-01-02 04:14"
 }
